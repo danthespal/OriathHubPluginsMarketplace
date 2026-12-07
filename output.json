@@ -30,9 +30,9 @@
           "Name": "Radar",
           "LatestCommit": {
             "Message": "1.1.5",
-            "Hash": "e2eda3e8d84579a5264614e65c332b45b5999fcf",
+            "Hash": "05605d619746cac46ac844fefbebbfd7486848a1",
             "Author": "danthespal",
-            "Date": "2026-09-20T15:01:33Z"
+            "Date": "2026-12-07T07:45:46Z"
           },
           "Releases": []
         }
@@ -90,9 +90,9 @@
           "Name": "Atlas",
           "LatestCommit": {
             "Message": "1.0.5",
-            "Hash": "55363491db73f04d1be2aded84658c2527604742",
+            "Hash": "e01dc58567059c6f0aff50e20450b9b90fc92ebf",
             "Author": "danthespal",
-            "Date": "2026-09-20T14:58:08Z"
+            "Date": "2026-12-07T07:44:53Z"
           },
           "Releases": []
         }
@@ -581,6 +581,6 @@
       "EndorsedAuthor": "danthespal"
     }
   ],
-  "Updated": "2026-12-07T01:26:49.5004146Z",
+  "Updated": "2026-12-07T10:28:14.3997317Z",
   "ModelVersion": "1"
 }
