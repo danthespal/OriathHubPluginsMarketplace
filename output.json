@@ -9,10 +9,10 @@
           "Location": "danthespal",
           "Name": "HealthBars",
           "LatestCommit": {
-            "Message": "1.0.5",
-            "Hash": "1ca3d70b49213f07c3330561bbf720c98088c42d",
+            "Message": "1.1.0\n\nFall back to default settings when settings.txt cannot be read or parsed,\ninstead of throwing out of OnEnable and leaving the plugin enabled with its\narea-change and DPS coroutines never started.\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "d09bad4ae65574da2e614e1bb94dae434f049406",
             "Author": "danthespal",
-            "Date": "2026-09-20T14:59:57Z"
+            "Date": "2026-12-08T22:31:46Z"
           },
           "Releases": []
         }
@@ -69,10 +69,10 @@
           "Location": "danthespal",
           "Name": "AutoHotKeyTrigger",
           "LatestCommit": {
-            "Message": "1.0.3",
-            "Hash": "66085a912c1df9942d0ae5d3ca06ad3955a0205a",
+            "Message": "1.1.0\n\n- Adding a profile whose name already exists no longer throws; the name is\n  kept in the input box instead.\n- Dropping a condition dragged from another rule no longer throws an\n  out-of-range exception; out-of-range swap indices are ignored.\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "43b314c4d9597c513c7ad169f3f610c73df88179",
             "Author": "danthespal",
-            "Date": "2026-09-20T14:58:29Z"
+            "Date": "2026-12-08T22:31:46Z"
           },
           "Releases": []
         }
@@ -89,10 +89,10 @@
           "Location": "danthespal",
           "Name": "Atlas",
           "LatestCommit": {
-            "Message": "1.0.5",
-            "Hash": "e01dc58567059c6f0aff50e20450b9b90fc92ebf",
+            "Message": "1.1.0\n\nFall back to default settings when settings.txt cannot be read or parsed,\ninstead of throwing out of OnEnable before the atlas map-node lease is\nrequested (which left the plugin enabled but drawing nothing).\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "2d67213aeb0fc2b97b0ce4544351e569b2e2402b",
             "Author": "danthespal",
-            "Date": "2026-12-07T07:44:53Z"
+            "Date": "2026-12-08T22:31:46Z"
           },
           "Releases": []
         }
@@ -581,6 +581,6 @@
       "EndorsedAuthor": "danthespal"
     }
   ],
-  "Updated": "2026-12-08T12:19:35.1311388Z",
+  "Updated": "2026-12-09T00:16:38.2618273Z",
   "ModelVersion": "1"
 }
