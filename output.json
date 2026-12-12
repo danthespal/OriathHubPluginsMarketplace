@@ -9,10 +9,10 @@
           "Location": "danthespal",
           "Name": "HealthBars",
           "LatestCommit": {
-            "Message": "1.1.0\n\nFall back to default settings when settings.txt cannot be read or parsed,\ninstead of throwing out of OnEnable and leaving the plugin enabled with its\narea-change and DPS coroutines never started.\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "d09bad4ae65574da2e614e1bb94dae434f049406",
+            "Message": "1.2.0\n\nBuild against OriathHub.Sdk 0.23.0 (regenerated GameStats/Animation/InventoryName enums).\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "cab8a9a0d8f7f3c46e9f0e359ae966bd7f3559be",
             "Author": "danthespal",
-            "Date": "2026-12-08T22:31:46Z"
+            "Date": "2026-12-12T10:13:13Z"
           },
           "Releases": []
         }
@@ -29,10 +29,10 @@
           "Location": "danthespal",
           "Name": "Radar",
           "LatestCommit": {
-            "Message": "1.1.5",
-            "Hash": "05605d619746cac46ac844fefbebbfd7486848a1",
+            "Message": "1.2.2\n\nRestore the global League Mechanic (*mission* rooms), Expedition2Encounter\nand Incursion Temple markers that the 1.2.1 targets.json update dropped.\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "5f4db0ff6290b055705738c5105ac48c23f9577a",
             "Author": "danthespal",
-            "Date": "2026-12-07T07:45:46Z"
+            "Date": "2026-12-12T11:23:01Z"
           },
           "Releases": []
         }
@@ -49,10 +49,10 @@
           "Location": "danthespal",
           "Name": "NinjaPricer",
           "LatestCommit": {
-            "Message": "1.0.5",
-            "Hash": "eff20945bc8c852f7c119386b12e303648fd2778",
+            "Message": "1.1.0\n\nBuild against OriathHub.Sdk 0.23.0 (regenerated GameStats/Animation/InventoryName enums).\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "454cb1b8ca35ef22e0b07f13444754e7774f51e0",
             "Author": "danthespal",
-            "Date": "2026-09-20T15:00:30Z"
+            "Date": "2026-12-12T10:13:09Z"
           },
           "Releases": []
         }
@@ -69,10 +69,10 @@
           "Location": "danthespal",
           "Name": "AutoHotKeyTrigger",
           "LatestCommit": {
-            "Message": "1.1.0\n\n- Adding a profile whose name already exists no longer throws; the name is\n  kept in the input box instead.\n- Dropping a condition dragged from another rule no longer throws an\n  out-of-range exception; out-of-range swap indices are ignored.\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "43b314c4d9597c513c7ad169f3f610c73df88179",
+            "Message": "1.2.0\n\nBuild against OriathHub.Sdk 0.23.0 (regenerated GameStats/Animation/InventoryName enums).\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "788b2c69b20cc53715901721753ebbb58cd8f298",
             "Author": "danthespal",
-            "Date": "2026-12-08T22:31:46Z"
+            "Date": "2026-12-12T10:13:12Z"
           },
           "Releases": []
         }
@@ -89,10 +89,10 @@
           "Location": "danthespal",
           "Name": "Atlas",
           "LatestCommit": {
-            "Message": "1.1.0\n\nFall back to default settings when settings.txt cannot be read or parsed,\ninstead of throwing out of OnEnable before the atlas map-node lease is\nrequested (which left the plugin enabled but drawing nothing).\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "2d67213aeb0fc2b97b0ce4544351e569b2e2402b",
+            "Message": "1.2.0\n\nBuild against OriathHub.Sdk 0.23.0 (regenerated GameStats/Animation/InventoryName enums).\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "0e33793017ca126fe21234bdc1fabe40a6f1ecc5",
             "Author": "danthespal",
-            "Date": "2026-12-08T22:31:46Z"
+            "Date": "2026-12-12T10:13:09Z"
           },
           "Releases": []
         }
@@ -109,10 +109,10 @@
           "Location": "danthespal",
           "Name": "Pathfinding",
           "LatestCommit": {
-            "Message": "1.0.2",
-            "Hash": "de87d1f5845980c2c8a29888d09687d999cf49e8",
+            "Message": "1.1.0\n\nBuild against OriathHub.Sdk 0.23.0 (regenerated GameStats/Animation/InventoryName enums).\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "ee8b4942518b5daf5af3836eb54110ef7786f638",
             "Author": "danthespal",
-            "Date": "2026-09-20T15:00:59Z"
+            "Date": "2026-12-12T10:13:10Z"
           },
           "Releases": []
         }
@@ -549,10 +549,10 @@
           "Location": "danthespal",
           "Name": "RitualWispFollow",
           "LatestCommit": {
-            "Message": "1.0.5",
-            "Hash": "0075b76717d875178ff645643ddbff821f001be9",
+            "Message": "1.1.0\n\nBuild against OriathHub.Sdk 0.23.0 (regenerated GameStats/Animation/InventoryName enums).\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "7af27bf34d4f9c42fea7d8ec75dc8269569d4eb9",
             "Author": "danthespal",
-            "Date": "2026-09-20T15:02:33Z"
+            "Date": "2026-12-12T10:13:11Z"
           },
           "Releases": []
         }
@@ -569,10 +569,10 @@
           "Location": "danthespal",
           "Name": "Sanctum",
           "LatestCommit": {
-            "Message": "1.0.5",
-            "Hash": "cc0201b29e555cbcab72eebfd1d8eca9afc91361",
+            "Message": "1.1.0\n\nBuild against OriathHub.Sdk 0.23.0 (regenerated GameStats/Animation/InventoryName enums).\n\nRead player stats from StatsChangedByItems first: it holds the current values (total_sanctum_honour matches the HUD), StatsChangedByBuffAndActions lags. Fixes the debug window Honour readout.\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "a91e867a537a5536c4290ca853c20726b4687e3e",
             "Author": "danthespal",
-            "Date": "2026-09-20T15:03:01Z"
+            "Date": "2026-12-12T10:13:10Z"
           },
           "Releases": []
         }
@@ -581,6 +581,6 @@
       "EndorsedAuthor": "danthespal"
     }
   ],
-  "Updated": "2026-12-12T04:27:42.6477926Z",
+  "Updated": "2026-12-12T20:59:32.1277825Z",
   "ModelVersion": "1"
 }
