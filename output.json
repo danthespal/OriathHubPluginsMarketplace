@@ -89,10 +89,10 @@
           "Location": "danthespal",
           "Name": "Atlas",
           "LatestCommit": {
-            "Message": "1.2.0\n\nBuild against OriathHub.Sdk 0.23.0 (regenerated GameStats/Animation/InventoryName enums).\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "0e33793017ca126fe21234bdc1fabe40a6f1ecc5",
+            "Message": "1.2.1: show player hideout info on atlas labels\n\nPlayer hideout nodes show the owner, modifier and reward under the map\nname; the maps a hideout modifies show the modifier and reward. Toggle:\nShow Player Hideout Info. Builds against OriathHub.Sdk 0.24.0.\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "a5be22a926badccb3a911138e10f93a23a056a9b",
             "Author": "danthespal",
-            "Date": "2026-12-12T10:13:09Z"
+            "Date": "2026-12-13T00:45:17Z"
           },
           "Releases": []
         }
@@ -369,6 +369,15 @@
           },
           "Releases": [
             {
+              "Id": "v1.4.0",
+              "Title": "RunePricer v1.4.0",
+              "FilesAttached": [
+                "RunePricer.zip"
+              ],
+              "Description": "",
+              "Date": "2026-09-10T12:31:28Z"
+            },
+            {
               "Id": "v1.2.8",
               "Title": "RunePricer v1.2.8",
               "FilesAttached": [
@@ -581,6 +590,6 @@
       "EndorsedAuthor": "danthespal"
     }
   ],
-  "Updated": "2026-12-12T20:59:32.1277825Z",
+  "Updated": "2026-12-13T09:15:47.2760111Z",
   "ModelVersion": "1"
 }
