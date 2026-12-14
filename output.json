@@ -598,10 +598,10 @@
           "Location": "danthespal",
           "Name": "ConquerorsBattleAssistant",
           "LatestCommit": {
-            "Message": "0.2.0\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "8deb59db5ec23ccb45394261d75f99cd1abbc032",
+            "Message": "0.4.0",
+            "Hash": "d534532289b89ea75d18ee5f51d4f1b6c7d1fff6",
             "Author": "danthespal",
-            "Date": "2026-12-14T06:09:31Z"
+            "Date": "2026-12-14T12:40:07Z"
           },
           "Releases": []
         }
@@ -610,6 +610,6 @@
       "EndorsedAuthor": "danthespal"
     }
   ],
-  "Updated": "2026-12-14T06:13:07.8971899Z",
+  "Updated": "2026-12-14T16:18:05.3811895Z",
   "ModelVersion": "1"
 }
