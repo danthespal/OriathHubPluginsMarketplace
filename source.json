@@ -233,6 +233,19 @@
       ],
       "Description": "",
       "EndorsedAuthor": "danthespal"
+    },
+    {
+      "Name": "ConquerorsBattleAssistant",
+      "OriginalAuthor": "danthespal",
+      "Repositories": [
+        {
+          "Author": "danthespal",
+          "Name": "ConquerorsBattleAssistant",
+          "Location": "danthespal"
+        }
+      ],
+      "Description": "",
+      "EndorsedAuthor": "danthespal"
     }
   ]
 }
