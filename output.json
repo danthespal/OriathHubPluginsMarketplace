@@ -588,8 +588,28 @@
       ],
       "Description": "",
       "EndorsedAuthor": "danthespal"
+    },
+    {
+      "Name": "ConquerorsBattleAssistant",
+      "OriginalAuthor": "danthespal",
+      "Forks": [
+        {
+          "Author": "danthespal",
+          "Location": "danthespal",
+          "Name": "ConquerorsBattleAssistant",
+          "LatestCommit": {
+            "Message": "0.2.0\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "8deb59db5ec23ccb45394261d75f99cd1abbc032",
+            "Author": "danthespal",
+            "Date": "2026-12-14T06:09:31Z"
+          },
+          "Releases": []
+        }
+      ],
+      "Description": "",
+      "EndorsedAuthor": "danthespal"
     }
   ],
-  "Updated": "2026-12-14T01:17:31.3270968Z",
+  "Updated": "2026-12-14T06:13:07.8971899Z",
   "ModelVersion": "1"
 }
