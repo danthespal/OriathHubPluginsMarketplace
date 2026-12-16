@@ -14,7 +14,8 @@
             "Author": "danthespal",
             "Date": "2026-12-12T10:13:13Z"
           },
-          "Releases": []
+          "Releases": [],
+          "Private": false
         }
       ],
       "Description": "Draw health, energy shield, mana and ward bars above entities in the game world. Supports customisable bar style and per-monster-type visibility rules.",
@@ -34,7 +35,8 @@
             "Author": "danthespal",
             "Date": "2026-12-15T08:40:57Z"
           },
-          "Releases": []
+          "Releases": [],
+          "Private": false
         }
       ],
       "Description": "Draws a live minimap overlay with entity positions, POI markers, and pathfinding routes. Highlights stairs, boss arenas, and Delve chests using built-in TGT file lists.",
@@ -54,7 +56,8 @@
             "Author": "danthespal",
             "Date": "2026-12-15T15:21:45Z"
           },
-          "Releases": []
+          "Releases": [],
+          "Private": false
         }
       ],
       "Description": "Overlays poe.ninja price tags on stash cells and lists all items in open tabs in a sidebar window. Highlights valuable items above a configurable chaos threshold.",
@@ -74,7 +77,8 @@
             "Author": "danthespal",
             "Date": "2026-12-15T08:40:41Z"
           },
-          "Releases": []
+          "Releases": [],
+          "Private": false
         }
       ],
       "Description": "Automatically presses keys for flasks and skills when user-defined conditions are met (vitals, buffs, nearby monsters, status effects). Supports multiple profiles and an emergency AutoQuit trigger.",
@@ -94,7 +98,8 @@
             "Author": "danthespal",
             "Date": "2026-12-13T00:45:17Z"
           },
-          "Releases": []
+          "Releases": [],
+          "Private": false
         }
       ],
       "Description": "Draws labels, biome borders, and group colours on the endgame atlas map. Supports named map groups, content filtering, and map search.",
@@ -114,7 +119,8 @@
             "Author": "danthespal",
             "Date": "2026-12-12T10:13:10Z"
           },
-          "Releases": []
+          "Releases": [],
+          "Private": false
         }
       ],
       "Description": "Draws a line from each monster to where it is pathing.",
@@ -153,7 +159,8 @@
               "Description": "## Added\r\n- Added a live Expedition control window with plan/clear actions, route strategy selection, detonator state, blast radius, fuse length, explosive count, and remnant count.\r\n- Added configurable plan and clear-route hotkeys.\r\n- Added route planning with terrain clearance, fuse-length constraints, route refinement, target anchoring, placed-explosive progress, and off-route detection.\r\n- Added named strategy files under config/strategies/, including Balanced, Remnants, Juiced, Fast, and Logbooks presets.\r\n- Added configurable route priorities and exalted-orb base weights for:- Runic Remnant rewards.\r\n-- Remnant monster waves.\r\n-- Chests and caverns.\r\n-- Runic monster markers.\r\n-- Marker categories and minimap icons.\r\n-- Propagating rune effects.\r\n- Added Runic Remnant price evaluation using compatible/selected rune-forge recipes.\r\n- Added price labels in the world, Large Map, minimap, and Runeshape reward panel.\r\n- Added Expedition research notes and the new user documentation.\r\n## Changed\r\n- Replaced the former map helper with the new route-planning flow.\r\n- Uses the live game-provided blast radius and fuse data instead of manual estimates.\r\n- Uses terrain-aware grid positions and entity-specific blast-radius bonuses.\r\n- Prevents caverns and remnants from being unearthed by the same explosion.\r\n- Clears route and price state when disabled or when the area changes.\r\n## Fixes\r\n- Fixed stale route/price state surviving disable and re-enable.\r\n- Fixed Large Map Runic Remnant price labels being hidden behind Radar\u2019s Expedition2Encounter icon by rendering those labels on the foreground layer.\r\n- Added bounds to controller/listener reads to avoid oversized corrupted game containers causing excessive allocations.",
               "Date": "2026-09-18T10:14:41Z"
             }
-          ]
+          ],
+          "Private": false
         }
       ],
       "Description": "",
@@ -192,7 +199,8 @@
               "Description": "",
               "Date": "2026-07-13T17:26:58Z"
             }
-          ]
+          ],
+          "Private": false
         }
       ],
       "Description": "",
@@ -231,7 +239,8 @@
               "Description": "",
               "Date": "2026-07-13T08:20:02Z"
             }
-          ]
+          ],
+          "Private": false
         }
       ],
       "Description": "",
@@ -279,7 +288,8 @@
               "Description": "",
               "Date": "2026-07-13T07:51:48Z"
             }
-          ]
+          ],
+          "Private": false
         }
       ],
       "Description": "",
@@ -345,7 +355,8 @@
               "Description": "",
               "Date": "2026-07-01T16:22:11Z"
             }
-          ]
+          ],
+          "Private": false
         }
       ],
       "Description": "",
@@ -360,12 +371,13 @@
           "Location": "tntuyen",
           "Name": "AutoPot",
           "LatestCommit": {
-            "Message": "AutoPot v1.1.0",
-            "Hash": "c7b027c6123de5e3e9846022c6c0df5784a779a5",
+            "Message": "AutoPot v1.2.0\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "ba4c5df30e4711e65234b726397418cb0fd58220",
             "Author": "tntuyen",
-            "Date": "2026-07-04T19:37:59Z"
+            "Date": "2026-12-16T08:15:56Z"
           },
-          "Releases": []
+          "Releases": [],
+          "Private": false
         }
       ],
       "Description": "",
@@ -431,7 +443,8 @@
               "Description": "## Fixes\r\n- Fixed a rare freeze/crash while the overlay was building its internal UI cache.\r\n- RunePricer: Rune-encounter prices now show correctly on the World overlay and the Large/Mini Map \u2014 previously they only - appeared on the reward selection panel.\r\n- RunePricer: Fixed the plugin losing track of the reward panel and rune encounters after the latest game update.\r\n- RunePricer: Removed an inaccurate estimated price that could appear for some uncut gem rewards.\r\n\r\n## Improved\r\n- RunePricer: Reduced overhead when tracking multiple rune encounters, for smoother performance in busy Expedition areas.\r\n- RunePricer: Fixed a potential crash when the game window is minimized.",
               "Date": "2026-09-10T12:31:28Z"
             }
-          ]
+          ],
+          "Private": false
         }
       ],
       "Description": "",
@@ -459,7 +472,8 @@
               "Description": "Updated SDK to 0.7.2",
               "Date": "2026-06-25T14:24:32Z"
             }
-          ]
+          ],
+          "Private": false
         }
       ],
       "Description": "",
@@ -570,7 +584,8 @@
               "Description": "**Full Changelog**: https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/compare/v1.3.5...v1.3.6",
               "Date": "2025-09-20T23:12:37Z"
             }
-          ]
+          ],
+          "Private": false
         }
       ],
       "Description": "",
@@ -590,7 +605,8 @@
             "Author": "danthespal",
             "Date": "2026-12-12T10:13:11Z"
           },
-          "Releases": []
+          "Releases": [],
+          "Private": false
         }
       ],
       "Description": "",
@@ -610,7 +626,8 @@
             "Author": "danthespal",
             "Date": "2026-12-12T10:13:10Z"
           },
-          "Releases": []
+          "Releases": [],
+          "Private": false
         }
       ],
       "Description": "",
@@ -630,13 +647,14 @@
             "Author": "danthespal",
             "Date": "2026-12-15T18:04:33Z"
           },
-          "Releases": []
+          "Releases": [],
+          "Private": false
         }
       ],
       "Description": "",
       "EndorsedAuthor": "danthespal"
     }
   ],
-  "Updated": "2026-12-16T06:45:42.7477737Z",
+  "Updated": "2026-12-16T12:12:13.1329689Z",
   "ModelVersion": "1"
 }
