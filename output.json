@@ -49,10 +49,10 @@
           "Location": "danthespal",
           "Name": "NinjaPricer",
           "LatestCommit": {
-            "Message": "1.1.0\n\nBuild against OriathHub.Sdk 0.23.0 (regenerated GameStats/Animation/InventoryName enums).\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "454cb1b8ca35ef22e0b07f13444754e7774f51e0",
+            "Message": "1.2.0",
+            "Hash": "a79161b035c73e80477db2feff5d4424b1e17889",
             "Author": "danthespal",
-            "Date": "2026-12-12T10:13:09Z"
+            "Date": "2026-12-15T15:21:45Z"
           },
           "Releases": []
         }
@@ -253,6 +253,24 @@
           },
           "Releases": [
             {
+              "Id": "0.7.1",
+              "Title": "Ritual 0.7.1",
+              "FilesAttached": [
+                "Ritual.zip"
+              ],
+              "Description": "",
+              "Date": "2026-07-13T07:51:48Z"
+            },
+            {
+              "Id": "0.7.0",
+              "Title": "Ritual 0.7.0",
+              "FilesAttached": [
+                "Ritual.zip"
+              ],
+              "Description": "",
+              "Date": "2026-07-13T07:51:48Z"
+            },
+            {
               "Id": "0.6.0",
               "Title": "Ritual 0.6.0",
               "FilesAttached": [
@@ -368,6 +386,15 @@
             "Date": "2026-09-10T12:31:28Z"
           },
           "Releases": [
+            {
+              "Id": "v1.5.0",
+              "Title": "RunePricer v1.5.0",
+              "FilesAttached": [
+                "RunePricer.zip"
+              ],
+              "Description": "",
+              "Date": "2026-09-10T12:31:28Z"
+            },
             {
               "Id": "v1.4.0",
               "Title": "RunePricer v1.4.0",
@@ -598,10 +625,10 @@
           "Location": "danthespal",
           "Name": "ConquerorsBattleAssistant",
           "LatestCommit": {
-            "Message": "0.4.0",
-            "Hash": "d534532289b89ea75d18ee5f51d4f1b6c7d1fff6",
+            "Message": "0.5.0",
+            "Hash": "287adcc24534c853abd3d838456ddc1dfbcce6bb",
             "Author": "danthespal",
-            "Date": "2026-12-14T12:40:07Z"
+            "Date": "2026-12-15T18:04:33Z"
           },
           "Releases": []
         }
@@ -610,6 +637,6 @@
       "EndorsedAuthor": "danthespal"
     }
   ],
-  "Updated": "2026-12-15T13:27:09.9265745Z",
+  "Updated": "2026-12-16T06:45:42.7477737Z",
   "ModelVersion": "1"
 }
