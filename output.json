@@ -9,10 +9,10 @@
           "Location": "danthespal",
           "Name": "HealthBars",
           "LatestCommit": {
-            "Message": "1.3.0",
-            "Hash": "b460abcf1fc8ad5b9da7903879a884ad83b0f5c6",
+            "Message": "1.3.5",
+            "Hash": "027303cc8b10b277920da0661e473a6b4fe4be17",
             "Author": "danthespal",
-            "Date": "2026-12-17T12:04:26Z"
+            "Date": "2026-12-17T18:45:24Z"
           },
           "Releases": [],
           "Private": true
@@ -30,10 +30,10 @@
           "Location": "danthespal",
           "Name": "Radar",
           "LatestCommit": {
-            "Message": "1.3.5",
-            "Hash": "89521fcf545c334e9cdcfc9f4d711025f2d36e71",
+            "Message": "1.4.0",
+            "Hash": "55ca982740e9753828979d571b29485ca46a3698",
             "Author": "danthespal",
-            "Date": "2026-12-17T12:04:11Z"
+            "Date": "2026-12-17T18:46:04Z"
           },
           "Releases": [],
           "Private": true
@@ -93,10 +93,10 @@
           "Location": "danthespal",
           "Name": "Atlas",
           "LatestCommit": {
-            "Message": "1.2.1: show player hideout info on atlas labels\n\nPlayer hideout nodes show the owner, modifier and reward under the map\nname; the maps a hideout modifies show the modifier and reward. Toggle:\nShow Player Hideout Info. Builds against OriathHub.Sdk 0.24.0.\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "a5be22a926badccb3a911138e10f93a23a056a9b",
+            "Message": "2.1.0",
+            "Hash": "c71d21e0a98875ebbe319f53368e88db5ebfe549",
             "Author": "danthespal",
-            "Date": "2026-12-13T00:45:17Z"
+            "Date": "2026-12-17T18:45:43Z"
           },
           "Releases": [],
           "Private": true
@@ -704,6 +704,6 @@
       "EndorsedAuthor": "MrOne"
     }
   ],
-  "Updated": "2026-12-17T17:22:10.7332517Z",
+  "Updated": "2026-12-17T18:47:30.1507737Z",
   "ModelVersion": "1"
 }
