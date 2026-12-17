@@ -653,8 +653,15 @@
       ],
       "Description": "",
       "EndorsedAuthor": "danthespal"
+    },
+    {
+      "Name": "KillCounter",
+      "OriginalAuthor": "MrOne",
+      "Forks": [],
+      "Description": "Tracks killed monsters (Normal, Magic, Rare, Unique)",
+      "EndorsedAuthor": "MrOne"
     }
   ],
-  "Updated": "2026-12-17T07:42:57.3680744Z",
+  "Updated": "2026-12-17T10:09:38.5634087Z",
   "ModelVersion": "1"
 }
