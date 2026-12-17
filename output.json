@@ -657,11 +657,44 @@
     {
       "Name": "KillCounter",
       "OriginalAuthor": "MrOne",
-      "Forks": [],
+      "Forks": [
+        {
+          "Author": "MrOneD",
+          "Location": "MrOneD",
+          "Name": "KillCounter",
+          "LatestCommit": {
+            "Message": "Initial commit",
+            "Hash": "8865220072ef2b32168c4f485ea8ba7f44fda944",
+            "Author": "MrOneD",
+            "Date": "2026-12-17T09:06:22Z"
+          },
+          "Releases": [
+            {
+              "Id": "0.4.0",
+              "Title": "KillCounter 0.4.0",
+              "FilesAttached": [
+                "KillCounter.zip"
+              ],
+              "Description": "",
+              "Date": "2026-12-17T09:06:22Z"
+            },
+            {
+              "Id": "0.3.0",
+              "Title": "KillCounter 0.3.0",
+              "FilesAttached": [
+                "KillCounter.zip"
+              ],
+              "Description": "",
+              "Date": "2026-12-17T09:06:22Z"
+            }
+          ],
+          "Private": true
+        }
+      ],
       "Description": "Tracks killed monsters (Normal, Magic, Rare, Unique)",
       "EndorsedAuthor": "MrOne"
     }
   ],
-  "Updated": "2026-12-17T10:18:29.188807Z",
+  "Updated": "2026-12-17T10:21:58.2047534Z",
   "ModelVersion": "1"
 }
