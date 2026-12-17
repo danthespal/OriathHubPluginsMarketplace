@@ -247,5 +247,19 @@
       "Description": "",
       "EndorsedAuthor": "danthespal"
     }
+    {
+      "Name": "Waystones",
+      "OriginalAuthor": "MrOne",
+      "Repositories": [
+        {
+          "Author": "MrOneD",
+          "Name": "KillCounter",
+          "Branch": "main",
+          "Location": "MrOneD"
+        }
+      ],
+      "Description": "Tracks killed monsters (Normal, Magic, Rare, Unique)",
+      "EndorsedAuthor": "MrOne"
+    },
   ]
 }
