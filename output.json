@@ -200,7 +200,7 @@
               "Date": "2026-07-13T17:26:58Z"
             }
           ],
-          "Private": false
+          "Private": true
         }
       ],
       "Description": "",
@@ -240,7 +240,7 @@
               "Date": "2026-07-13T08:20:02Z"
             }
           ],
-          "Private": false
+          "Private": true
         }
       ],
       "Description": "",
@@ -289,7 +289,7 @@
               "Date": "2026-07-13T07:51:48Z"
             }
           ],
-          "Private": false
+          "Private": true
         }
       ],
       "Description": "",
@@ -310,6 +310,15 @@
             "Date": "2026-07-01T16:22:11Z"
           },
           "Releases": [
+            {
+              "Id": "0.6.5",
+              "Title": "Waystones 0.6.5",
+              "FilesAttached": [
+                "Waystones.zip"
+              ],
+              "Description": "",
+              "Date": "2026-07-01T16:22:11Z"
+            },
             {
               "Id": "0.6.4",
               "Title": "Waystones 0.6.4",
@@ -356,7 +365,7 @@
               "Date": "2026-07-01T16:22:11Z"
             }
           ],
-          "Private": false
+          "Private": true
         }
       ],
       "Description": "",
@@ -695,6 +704,6 @@
       "EndorsedAuthor": "MrOne"
     }
   ],
-  "Updated": "2026-12-17T15:59:48.5568763Z",
+  "Updated": "2026-12-17T17:22:10.7332517Z",
   "ModelVersion": "1"
 }
