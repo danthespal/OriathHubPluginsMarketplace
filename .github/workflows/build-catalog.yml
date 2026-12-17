@@ -47,25 +47,16 @@ jobs:
       - name: Build DataProcessor
         run: dotnet publish tool/DataProcessor/DataProcessor.csproj -c Release -o dp_out
 
-      # Read-only token from the "OriathHub Plugin Access" GitHub App, so private plugin repos of this
-      # owner are listed too (with Private: true). Until the variable/secret below exist the step is
-      # skipped and GITHUB_TOKEN is used, which only sees public repos.
+      # Private plugin repos are read with the "OriathHub Plugin Access" GitHub App: the tool mints a
+      # read-only token for each owner's own installation (one installation token cannot read another
+      # account's repos). Without these it lists public repos only, with GITHUB_TOKEN.
       #   vars.PLUGIN_ACCESS_CLIENT_ID      the App's Client ID
       #   secrets.PLUGIN_ACCESS_PRIVATE_KEY the App's private key (.pem)
-      - name: Mint plugin access token
-        id: app-token
-        if: ${{ vars.PLUGIN_ACCESS_CLIENT_ID != '' }}
-        uses: actions/create-github-app-token@v3
-        with:
-          client-id: ${{ vars.PLUGIN_ACCESS_CLIENT_ID }}
-          private-key: ${{ secrets.PLUGIN_ACCESS_PRIVATE_KEY }}
-          owner: ${{ github.repository_owner }}
-          permission-contents: read
-          permission-metadata: read
-
       - name: Generate output.json
         env:
-          gh_token: ${{ steps.app-token.outputs.token || secrets.GITHUB_TOKEN }}
+          gh_token: ${{ secrets.GITHUB_TOKEN }}
+          PLUGIN_ACCESS_CLIENT_ID: ${{ vars.PLUGIN_ACCESS_CLIENT_ID }}
+          PLUGIN_ACCESS_PRIVATE_KEY: ${{ secrets.PLUGIN_ACCESS_PRIVATE_KEY }}
         run: dotnet dp_out/DataProcessor.dll build source.json > data/output.json
 
       - name: Commit to data branch
