@@ -246,7 +246,7 @@
       ],
       "Description": "",
       "EndorsedAuthor": "danthespal"
-    }
+    },
     {
       "Name": "KillCounter",
       "OriginalAuthor": "MrOne",
@@ -260,6 +260,6 @@
       ],
       "Description": "Tracks killed monsters (Normal, Magic, Rare, Unique)",
       "EndorsedAuthor": "MrOne"
-    },
+    }
   ]
 }
