@@ -72,10 +72,10 @@
           "Location": "danthespal",
           "Name": "AutoHotKeyTrigger",
           "LatestCommit": {
-            "Message": "1.3.0",
-            "Hash": "19b033cdf02e4688b24199ab3101f76c258619c7",
+            "Message": "2.0.0",
+            "Hash": "dfee6d6a0fbf399c6cb5dbe00488c40f8728cbc4",
             "Author": "danthespal",
-            "Date": "2026-12-15T08:40:41Z"
+            "Date": "2026-12-18T07:22:27Z"
           },
           "Releases": [],
           "Private": true
@@ -651,10 +651,10 @@
           "Location": "danthespal",
           "Name": "ConquerorsBattleAssistant",
           "LatestCommit": {
-            "Message": "0.5.0",
-            "Hash": "287adcc24534c853abd3d838456ddc1dfbcce6bb",
+            "Message": "0.6.0",
+            "Hash": "fce660c39653741a786567e1d91130baff329e0b",
             "Author": "danthespal",
-            "Date": "2026-12-15T18:04:33Z"
+            "Date": "2026-12-18T07:22:47Z"
           },
           "Releases": [],
           "Private": true
@@ -704,6 +704,6 @@
       "EndorsedAuthor": "MrOne"
     }
   ],
-  "Updated": "2026-12-18T07:06:12.293302Z",
+  "Updated": "2026-12-18T07:26:24.4181132Z",
   "ModelVersion": "1"
 }
