@@ -749,11 +749,36 @@
     {
       "Name": "WarSpoils",
       "OriginalAuthor": "Halimzaki",
-      "Forks": [],
+      "Forks": [
+        {
+          "Author": "Halimzaki",
+          "Location": "Halimzaki",
+          "Name": "WarSpoils",
+          "LatestCommit": {
+            "Message": "Initial commit\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "49df3af2d61bcf00b19987d0ae76f3f4246201f7",
+            "Author": "Halimzaki",
+            "Date": "2026-12-18T15:38:23Z"
+          },
+          "Releases": [
+            {
+              "Id": "v1.0.1",
+              "Title": "War Spoils 1.0.1",
+              "FilesAttached": [
+                "WarSpoils-1.0.1.zip"
+              ],
+              "Description": "Built against OriathHub SDK 0.29.0.\n\nInstall: extract the zip into your OriathHub Plugins folder (gives Plugins\\WarSpoils\\WarSpoils.dll).\n\nSHA-256 (WarSpoils-1.0.1.zip): C701297E351C8007A6FE931939C7FAB124777DD741A395B9F1380D2F9A157194\nSHA-256 (WarSpoils.dll): F1DD676F2AC608E04BFE2336F10614EF6480290FC687A1A3DDA01626ED69507E",
+              "Date": "2026-12-18T15:38:23Z",
+              "Prerelease": false
+            }
+          ],
+          "Private": true
+        }
+      ],
       "Description": "Shows the poe.ninja price on every War Spoils reward (gear and gems) and highlights the most valuable pick.",
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-18T18:33:49.8673855Z",
+  "Updated": "2026-12-18T18:36:56.722065Z",
   "ModelVersion": "1"
 }
