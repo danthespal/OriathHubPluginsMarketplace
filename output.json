@@ -148,7 +148,8 @@
                 "Expedition.zip"
               ],
               "Description": "",
-              "Date": "2026-09-18T10:52:56Z"
+              "Date": "2026-09-18T10:52:56Z",
+              "Prerelease": false
             },
             {
               "Id": "0.5.0",
@@ -157,7 +158,8 @@
                 "Expedition.zip"
               ],
               "Description": "## Added\r\n- Added a live Expedition control window with plan/clear actions, route strategy selection, detonator state, blast radius, fuse length, explosive count, and remnant count.\r\n- Added configurable plan and clear-route hotkeys.\r\n- Added route planning with terrain clearance, fuse-length constraints, route refinement, target anchoring, placed-explosive progress, and off-route detection.\r\n- Added named strategy files under config/strategies/, including Balanced, Remnants, Juiced, Fast, and Logbooks presets.\r\n- Added configurable route priorities and exalted-orb base weights for:- Runic Remnant rewards.\r\n-- Remnant monster waves.\r\n-- Chests and caverns.\r\n-- Runic monster markers.\r\n-- Marker categories and minimap icons.\r\n-- Propagating rune effects.\r\n- Added Runic Remnant price evaluation using compatible/selected rune-forge recipes.\r\n- Added price labels in the world, Large Map, minimap, and Runeshape reward panel.\r\n- Added Expedition research notes and the new user documentation.\r\n## Changed\r\n- Replaced the former map helper with the new route-planning flow.\r\n- Uses the live game-provided blast radius and fuse data instead of manual estimates.\r\n- Uses terrain-aware grid positions and entity-specific blast-radius bonuses.\r\n- Prevents caverns and remnants from being unearthed by the same explosion.\r\n- Clears route and price state when disabled or when the area changes.\r\n## Fixes\r\n- Fixed stale route/price state surviving disable and re-enable.\r\n- Fixed Large Map Runic Remnant price labels being hidden behind Radar\u2019s Expedition2Encounter icon by rendering those labels on the foreground layer.\r\n- Added bounds to controller/listener reads to avoid oversized corrupted game containers causing excessive allocations.",
-              "Date": "2026-09-18T10:14:41Z"
+              "Date": "2026-09-18T10:14:41Z",
+              "Prerelease": false
             }
           ],
           "Private": true
@@ -188,7 +190,8 @@
                 "Notify.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T17:26:58Z"
+              "Date": "2026-07-13T17:26:58Z",
+              "Prerelease": false
             },
             {
               "Id": "0.2.0",
@@ -197,7 +200,8 @@
                 "Notify.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T17:26:58Z"
+              "Date": "2026-07-13T17:26:58Z",
+              "Prerelease": false
             }
           ],
           "Private": true
@@ -228,7 +232,8 @@
                 "ExpMeter.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T08:20:02Z"
+              "Date": "2026-07-13T08:20:02Z",
+              "Prerelease": false
             },
             {
               "Id": "0.3.0",
@@ -237,7 +242,8 @@
                 "ExpMeter.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T08:20:02Z"
+              "Date": "2026-07-13T08:20:02Z",
+              "Prerelease": false
             }
           ],
           "Private": true
@@ -268,7 +274,8 @@
                 "Ritual.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T07:51:48Z"
+              "Date": "2026-07-13T07:51:48Z",
+              "Prerelease": false
             },
             {
               "Id": "0.7.0",
@@ -277,7 +284,8 @@
                 "Ritual.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T07:51:48Z"
+              "Date": "2026-07-13T07:51:48Z",
+              "Prerelease": false
             },
             {
               "Id": "0.6.0",
@@ -286,7 +294,8 @@
                 "Ritual.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T07:51:48Z"
+              "Date": "2026-07-13T07:51:48Z",
+              "Prerelease": false
             }
           ],
           "Private": true
@@ -317,7 +326,8 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z"
+              "Date": "2026-07-01T16:22:11Z",
+              "Prerelease": false
             },
             {
               "Id": "0.6.4",
@@ -326,7 +336,8 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z"
+              "Date": "2026-07-01T16:22:11Z",
+              "Prerelease": false
             },
             {
               "Id": "0.6.3",
@@ -335,7 +346,8 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z"
+              "Date": "2026-07-01T16:22:11Z",
+              "Prerelease": false
             },
             {
               "Id": "0.6.2",
@@ -344,7 +356,8 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z"
+              "Date": "2026-07-01T16:22:11Z",
+              "Prerelease": false
             },
             {
               "Id": "0.6.1",
@@ -353,7 +366,8 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z"
+              "Date": "2026-07-01T16:22:11Z",
+              "Prerelease": false
             },
             {
               "Id": "0.6.0",
@@ -362,7 +376,8 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z"
+              "Date": "2026-07-01T16:22:11Z",
+              "Prerelease": false
             }
           ],
           "Private": true
@@ -414,7 +429,8 @@
                 "RunePricer.zip"
               ],
               "Description": "",
-              "Date": "2026-09-10T12:31:28Z"
+              "Date": "2026-09-10T12:31:28Z",
+              "Prerelease": false
             },
             {
               "Id": "v1.4.0",
@@ -423,7 +439,8 @@
                 "RunePricer.zip"
               ],
               "Description": "",
-              "Date": "2026-09-10T12:31:28Z"
+              "Date": "2026-09-10T12:31:28Z",
+              "Prerelease": false
             },
             {
               "Id": "v1.2.8",
@@ -432,7 +449,8 @@
                 "RunePricer.zip"
               ],
               "Description": "- bug fix",
-              "Date": "2026-09-10T12:31:28Z"
+              "Date": "2026-09-10T12:31:28Z",
+              "Prerelease": false
             },
             {
               "Id": "v1.2.7",
@@ -441,7 +459,8 @@
                 "RunePricer.zip"
               ],
               "Description": "### Changed\r\n- The Runeshape panel search now uses the host\u0027s fast UI readers instead of its own memory offsets. That makes it faster (one read per panel instead of one per child) and less likely to break after game patches.\r\n- Rebuilt against SDK 0.18.0 (from 0.12.0).",
-              "Date": "2026-09-10T12:31:28Z"
+              "Date": "2026-09-10T12:31:28Z",
+              "Prerelease": false
             },
             {
               "Id": "v1.2.6",
@@ -450,7 +469,8 @@
                 "RunePricer.zip"
               ],
               "Description": "## Fixes\r\n- Fixed a rare freeze/crash while the overlay was building its internal UI cache.\r\n- RunePricer: Rune-encounter prices now show correctly on the World overlay and the Large/Mini Map \u2014 previously they only - appeared on the reward selection panel.\r\n- RunePricer: Fixed the plugin losing track of the reward panel and rune encounters after the latest game update.\r\n- RunePricer: Removed an inaccurate estimated price that could appear for some uncut gem rewards.\r\n\r\n## Improved\r\n- RunePricer: Reduced overhead when tracking multiple rune encounters, for smoother performance in busy Expedition areas.\r\n- RunePricer: Fixed a potential crash when the game window is minimized.",
-              "Date": "2026-09-10T12:31:28Z"
+              "Date": "2026-09-10T12:31:28Z",
+              "Prerelease": false
             }
           ],
           "Private": true
@@ -479,7 +499,8 @@
               "Title": "BetterLootTracker v1.9.1",
               "FilesAttached": [],
               "Description": "Updated SDK to 0.7.2",
-              "Date": "2026-06-25T14:24:32Z"
+              "Date": "2026-06-25T14:24:32Z",
+              "Prerelease": false
             }
           ],
           "Private": false
@@ -510,7 +531,8 @@
                 "AuraTracker.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/AuraTracker/compare/v1.3.8.9...v1.3.8.10",
-              "Date": "2026-09-20T15:43:02Z"
+              "Date": "2026-09-20T15:43:02Z",
+              "Prerelease": false
             },
             {
               "Id": "v1.3.8.9",
@@ -519,7 +541,8 @@
                 "AuraTracker.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/AuraTracker/compare/v1.3.8.8...v1.3.8.9",
-              "Date": "2026-09-05T01:46:03Z"
+              "Date": "2026-09-05T01:46:03Z",
+              "Prerelease": false
             },
             {
               "Id": "v1.3.8.8",
@@ -528,7 +551,8 @@
                 "AuraTracker.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/AuraTracker/compare/1.3.8.7...v1.3.8.8",
-              "Date": "2026-08-22T15:47:08Z"
+              "Date": "2026-08-22T15:47:08Z",
+              "Prerelease": false
             },
             {
               "Id": "v1.3.8.5",
@@ -537,7 +561,8 @@
                 "AuraTracker-v1.3.8.5.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/AuraTracker/compare/v1.3.8.4...v1.3.8.5",
-              "Date": "2026-06-23T22:05:35Z"
+              "Date": "2026-06-23T22:05:35Z",
+              "Prerelease": false
             },
             {
               "Id": "v1.3.8.4",
@@ -546,7 +571,8 @@
                 "AuraTracker-v1.3.8.4.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/AuraTracker/compare/v1.3.8.3...v1.3.8.4",
-              "Date": "2026-06-23T21:27:53Z"
+              "Date": "2026-06-23T21:27:53Z",
+              "Prerelease": false
             },
             {
               "Id": "v1.3.8.2",
@@ -555,7 +581,8 @@
                 "AuraTracker-v1.3.8.2.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/compare/v1.3.8.1...v1.3.8.2",
-              "Date": "2025-10-02T05:31:58Z"
+              "Date": "2025-10-02T05:31:58Z",
+              "Prerelease": false
             },
             {
               "Id": "v1.3.8.1",
@@ -564,7 +591,8 @@
                 "AuraTracker-v1.3.8.1.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/compare/v1.3.8...v1.3.8.1",
-              "Date": "2025-09-30T18:25:48Z"
+              "Date": "2025-09-30T18:25:48Z",
+              "Prerelease": false
             },
             {
               "Id": "v1.3.8",
@@ -573,7 +601,8 @@
                 "AuraTracker-v1.3.8.zip"
               ],
               "Description": "## What\u0027s Changed\n* Refactor AuraTracker into modular components by @derekShaheen in https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/pull/1\n* Structure Refactor by @derekShaheen in https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/pull/2\n* Detect open menus via LargeMap center by @derekShaheen in https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/pull/3\n\n## New Contributors\n* @derekShaheen made their first contribution in https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/pull/1\n\n**Full Changelog**: https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/compare/v1.3.7...v1.3.8",
-              "Date": "2025-09-26T00:59:28Z"
+              "Date": "2025-09-26T00:59:28Z",
+              "Prerelease": false
             },
             {
               "Id": "v1.3.7",
@@ -582,7 +611,8 @@
                 "AuraTracker-v1.3.7.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/compare/v1.3.6...v1.3.7",
-              "Date": "2025-09-24T21:38:58Z"
+              "Date": "2025-09-24T21:38:58Z",
+              "Prerelease": false
             },
             {
               "Id": "v1.3.6",
@@ -591,7 +621,8 @@
                 "AuraTracker-v1.3.6.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/compare/v1.3.5...v1.3.6",
-              "Date": "2025-09-20T23:12:37Z"
+              "Date": "2025-09-20T23:12:37Z",
+              "Prerelease": false
             }
           ],
           "Private": false
@@ -679,13 +710,24 @@
           },
           "Releases": [
             {
+              "Id": "0.5.0",
+              "Title": "KillCounter 0.5.0",
+              "FilesAttached": [
+                "KillCounter.zip"
+              ],
+              "Description": "",
+              "Date": "2026-12-17T09:06:22Z",
+              "Prerelease": false
+            },
+            {
               "Id": "0.4.0",
               "Title": "KillCounter 0.4.0",
               "FilesAttached": [
                 "KillCounter.zip"
               ],
               "Description": "",
-              "Date": "2026-12-17T09:06:22Z"
+              "Date": "2026-12-17T09:06:22Z",
+              "Prerelease": false
             },
             {
               "Id": "0.3.0",
@@ -694,7 +736,8 @@
                 "KillCounter.zip"
               ],
               "Description": "",
-              "Date": "2026-12-17T09:06:22Z"
+              "Date": "2026-12-17T09:06:22Z",
+              "Prerelease": false
             }
           ],
           "Private": true
@@ -702,8 +745,15 @@
       ],
       "Description": "Tracks killed monsters (Normal, Magic, Rare, Unique)",
       "EndorsedAuthor": "MrOne"
+    },
+    {
+      "Name": "WarSpoils",
+      "OriginalAuthor": "Halimzaki",
+      "Forks": [],
+      "Description": "Shows the poe.ninja price on every War Spoils reward (gear and gems) and highlights the most valuable pick.",
+      "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-18T14:18:41.8023764Z",
+  "Updated": "2026-12-18T18:33:49.8673855Z",
   "ModelVersion": "1"
 }
