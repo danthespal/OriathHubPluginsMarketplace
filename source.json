@@ -260,6 +260,20 @@
       ],
       "Description": "Tracks killed monsters (Normal, Magic, Rare, Unique)",
       "EndorsedAuthor": "MrOne"
+    },
+    {
+      "Name": "WarSpoils",
+      "OriginalAuthor": "Halimzaki",
+      "Repositories": [
+        {
+          "Author": "Halimzaki",
+          "Name": "WarSpoils",
+          "Branch": "main",
+          "Location": "Halimzaki"
+        }
+      ],
+      "Description": "Shows the poe.ninja price on every War Spoils reward (gear and gems) and highlights the most valuable pick.",
+      "EndorsedAuthor": "Halimzaki"
     }
   ]
 }
