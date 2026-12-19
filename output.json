@@ -405,10 +405,10 @@
           "Location": "tntuyen",
           "Name": "AutoPot",
           "LatestCommit": {
-            "Message": "AutoPot v1.3.0: thresholds as % of total pool with reserved part locked\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "23d5c34c1a5a43c68ef54b5b9126437c52f2331e",
+            "Message": "Merge pull request #3 from MrOneD/fix-es-dc\n\nImprove auto-disconnect reliability with retries and pause automation\u2026",
+            "Hash": "44c9c313725fb48606960936a7966f034c316397",
             "Author": "tntuyen",
-            "Date": "2026-12-16T15:40:36Z"
+            "Date": "2026-12-19T10:56:12Z"
           },
           "Releases": [],
           "Private": false
@@ -799,6 +799,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-19T09:43:41.9244785Z",
+  "Updated": "2026-12-19T13:30:16.275245Z",
   "ModelVersion": "1"
 }
