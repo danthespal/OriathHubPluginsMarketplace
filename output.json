@@ -797,8 +797,40 @@
       ],
       "Description": "Shows the poe.ninja price on every War Spoils reward (gear and gems) and highlights the most valuable pick.",
       "EndorsedAuthor": "Halimzaki"
+    },
+    {
+      "Name": "Stashie",
+      "OriginalAuthor": "MrOne",
+      "Forks": [
+        {
+          "Author": "MrOneD",
+          "Location": "MrOneD",
+          "Name": "Stashie",
+          "LatestCommit": {
+            "Message": "Initial commit",
+            "Hash": "53c6c90fcc0d76dbd9e6ad460aa9b9c7ebdf25fb",
+            "Author": "MrOneD",
+            "Date": "2026-12-20T13:48:46Z"
+          },
+          "Releases": [
+            {
+              "Id": "0.1.0",
+              "Title": "Stashie 0.1.0",
+              "FilesAttached": [
+                "Stashie.zip"
+              ],
+              "Description": "",
+              "Date": "2026-12-20T13:48:46Z",
+              "Prerelease": false
+            }
+          ],
+          "Private": true
+        }
+      ],
+      "Description": "Moves items from Inventory to Stash via randomized Ctrl\u002BLMB clicks with multi-slot detection, ignored slots, and optional tab switching.",
+      "EndorsedAuthor": "MrOne"
     }
   ],
-  "Updated": "2026-12-20T16:17:46.2378796Z",
+  "Updated": "2026-12-20T18:25:46.4569903Z",
   "ModelVersion": "1"
 }
