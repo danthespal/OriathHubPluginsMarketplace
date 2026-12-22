@@ -142,6 +142,16 @@
           },
           "Releases": [
             {
+              "Id": "1.2.4",
+              "Title": "Expedition 1.2.4",
+              "FilesAttached": [
+                "Expedition.zip"
+              ],
+              "Description": "",
+              "Date": "2026-09-18T10:52:56Z",
+              "Prerelease": false
+            },
+            {
               "Id": "1.2.3",
               "Title": "Expedition 1.2.3",
               "FilesAttached": [
@@ -923,6 +933,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-22T21:35:15.1958572Z",
+  "Updated": "2026-12-22T21:36:58.3014403Z",
   "ModelVersion": "1"
 }
