@@ -30,10 +30,10 @@
           "Location": "danthespal",
           "Name": "Radar",
           "LatestCommit": {
-            "Message": "1.4.3",
-            "Hash": "37806fb854a9031da5d549ffb34ddea78be29298",
+            "Message": "1.4.4",
+            "Hash": "9ab09461a7c63ff150530c725d1a010414129da8",
             "Author": "danthespal",
-            "Date": "2026-12-19T16:39:42Z"
+            "Date": "2026-12-22T20:07:39Z"
           },
           "Releases": [],
           "Private": true
@@ -691,10 +691,10 @@
           "Location": "danthespal",
           "Name": "Sanctum",
           "LatestCommit": {
-            "Message": "1.1.0\n\nBuild against OriathHub.Sdk 0.23.0 (regenerated GameStats/Animation/InventoryName enums).\n\nRead player stats from StatsChangedByItems first: it holds the current values (total_sanctum_honour matches the HUD), StatsChangedByBuffAndActions lags. Fixes the debug window Honour readout.\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "a91e867a537a5536c4290ca853c20726b4687e3e",
+            "Message": "1.1.1",
+            "Hash": "42b5edf6a2143777c6ac2f3091a24ac4c39374f3",
             "Author": "danthespal",
-            "Date": "2026-12-12T10:13:10Z"
+            "Date": "2026-12-22T20:07:24Z"
           },
           "Releases": [],
           "Private": true
@@ -913,6 +913,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-22T20:03:06.2311093Z",
+  "Updated": "2026-12-22T20:07:53.321839Z",
   "ModelVersion": "1"
 }
