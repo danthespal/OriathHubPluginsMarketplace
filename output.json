@@ -859,8 +859,40 @@
       ],
       "Description": "Moves items from Inventory to Stash via randomized Ctrl\u002BLMB clicks with multi-slot detection, ignored slots, and optional tab switching.",
       "EndorsedAuthor": "MrOne"
+    },
+    {
+      "Name": "WellOfSoulsTiers",
+      "OriginalAuthor": "Halimzaki",
+      "Forks": [
+        {
+          "Author": "Halimzaki",
+          "Location": "Halimzaki",
+          "Name": "WellOfSoulsTiers",
+          "LatestCommit": {
+            "Message": "Initial commit\n\nCo-Authored-By: Claude Opus 5.6 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "299c0ddabd52af33798a4f19b6aa63c549938046",
+            "Author": "Halimzaki",
+            "Date": "2026-12-22T09:47:20Z"
+          },
+          "Releases": [
+            {
+              "Id": "v1.0.1",
+              "Title": "Well of Souls Tiers 1.0.1",
+              "FilesAttached": [
+                "WellOfSoulsTiers-1.0.1.zip"
+              ],
+              "Description": "Built against OriathHub SDK 0.32.0.\n\nInstall: extract the zip into your OriathHub Plugins folder (gives Plugins\\WellOfSoulsTiers\\WellOfSoulsTiers.dll).\n\nSHA-256 (WellOfSoulsTiers-1.0.1.zip): 6D0644B48E39DCCC61DD244F51C96A6793558B2E8900FE4BC4469F77EB44684A\nSHA-256 (WellOfSoulsTiers.dll): 5B28937E2DF184D33842588E15A17EDAD641FF267519965B2E71BF1E5AF4BF50\n",
+              "Date": "2026-12-22T09:47:20Z",
+              "Prerelease": false
+            }
+          ],
+          "Private": true
+        }
+      ],
+      "Description": "Shows the tier of each modifier the Well of Souls offers.",
+      "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-22T14:34:02.6474864Z",
+  "Updated": "2026-12-22T14:35:04.9541397Z",
   "ModelVersion": "1"
 }
