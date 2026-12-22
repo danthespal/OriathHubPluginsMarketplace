@@ -288,6 +288,20 @@
       ],
       "Description": "Moves items from Inventory to Stash via randomized Ctrl+LMB clicks with multi-slot detection, ignored slots, and optional tab switching.",
       "EndorsedAuthor": "MrOne"
+    },
+    {
+      "Name": "WellOfSoulsTiers",
+      "OriginalAuthor": "Halimzaki",
+      "Repositories": [
+        {
+          "Author": "Halimzaki",
+          "Name": "WellOfSoulsTiers",
+          "Branch": "master",
+          "Location": "Halimzaki"
+        }
+      ],
+      "Description": "Shows the tier of each modifier the Well of Souls offers.",
+      "EndorsedAuthor": "Halimzaki"
     }
   ]
 }
