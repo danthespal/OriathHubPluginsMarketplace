@@ -142,6 +142,16 @@
           },
           "Releases": [
             {
+              "Id": "1.2.3",
+              "Title": "Expedition 1.2.3",
+              "FilesAttached": [
+                "Expedition.zip"
+              ],
+              "Description": "",
+              "Date": "2026-09-18T10:52:56Z",
+              "Prerelease": false
+            },
+            {
               "Id": "1.2.1",
               "Title": "Expedition 1.2.1",
               "FilesAttached": [
@@ -851,6 +861,6 @@
       "EndorsedAuthor": "MrOne"
     }
   ],
-  "Updated": "2026-12-22T14:32:11.5983367Z",
+  "Updated": "2026-12-22T14:34:02.6474864Z",
   "ModelVersion": "1"
 }
