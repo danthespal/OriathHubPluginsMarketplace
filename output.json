@@ -453,6 +453,16 @@
           },
           "Releases": [
             {
+              "Id": "v1.5.1",
+              "Title": "RunePricer v1.5.1",
+              "FilesAttached": [
+                "RunePricer.zip"
+              ],
+              "Description": "",
+              "Date": "2026-09-10T12:31:28Z",
+              "Prerelease": false
+            },
+            {
               "Id": "v1.5.0",
               "Title": "RunePricer v1.5.0",
               "FilesAttached": [
@@ -913,6 +923,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-22T20:09:44.7740431Z",
+  "Updated": "2026-12-22T20:10:51.1322679Z",
   "ModelVersion": "1"
 }
