@@ -9,10 +9,10 @@
           "Location": "danthespal",
           "Name": "HealthBars",
           "LatestCommit": {
-            "Message": "1.3.5",
-            "Hash": "027303cc8b10b277920da0661e473a6b4fe4be17",
+            "Message": "1.3.6",
+            "Hash": "e1d5d12d52fb73afa2885d170a67c5068c1c4292",
             "Author": "danthespal",
-            "Date": "2026-12-17T18:45:24Z"
+            "Date": "2026-12-22T20:08:20Z"
           },
           "Releases": [],
           "Private": true
@@ -51,10 +51,10 @@
           "Location": "danthespal",
           "Name": "NinjaPricer",
           "LatestCommit": {
-            "Message": "1.2.0",
-            "Hash": "a79161b035c73e80477db2feff5d4424b1e17889",
+            "Message": "1.2.1",
+            "Hash": "08b85bc7f3237e27b367ebe3cb7cac29cde39952",
             "Author": "danthespal",
-            "Date": "2026-12-15T15:21:45Z"
+            "Date": "2026-12-22T20:08:07Z"
           },
           "Releases": [],
           "Private": true
@@ -712,10 +712,10 @@
           "Location": "danthespal",
           "Name": "ConquerorsBattleAssistant",
           "LatestCommit": {
-            "Message": "0.6.0",
-            "Hash": "fce660c39653741a786567e1d91130baff329e0b",
+            "Message": "update",
+            "Hash": "292fb81b5755ceb7844d30cfd403ed1f8471423c",
             "Author": "danthespal",
-            "Date": "2026-12-18T07:22:47Z"
+            "Date": "2026-12-22T20:08:52Z"
           },
           "Releases": [],
           "Private": true
@@ -913,6 +913,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-22T20:07:53.321839Z",
+  "Updated": "2026-12-22T20:08:48.5977256Z",
   "ModelVersion": "1"
 }
