@@ -30,10 +30,10 @@
           "Location": "danthespal",
           "Name": "Radar",
           "LatestCommit": {
-            "Message": "1.4.5",
-            "Hash": "c8ac3250126e09e2070e770fce8d2c93a0bd73ae",
+            "Message": "1.4.6",
+            "Hash": "83414a1aec76b0abfd74fdf99b5d33bbfa5a4da1",
             "Author": "danthespal",
-            "Date": "2026-12-24T10:06:10Z"
+            "Date": "2026-12-24T10:53:01Z"
           },
           "Releases": [],
           "Private": true
@@ -963,6 +963,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-24T10:07:45.0517404Z",
+  "Updated": "2026-12-24T10:53:26.9504367Z",
   "ModelVersion": "1"
 }
