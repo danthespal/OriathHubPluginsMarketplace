@@ -919,12 +919,22 @@
           "Location": "Halimzaki",
           "Name": "WellOfSoulsTiers",
           "LatestCommit": {
-            "Message": "Initial commit\n\nCo-Authored-By: Claude Opus 5.6 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "299c0ddabd52af33798a4f19b6aa63c549938046",
+            "Message": "1.0.2: tell apart tiers that share a roll\n\nCo-Authored-By: Claude Opus 5.6 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "1bf9e055527107cc1bc3182198ddea14e9afbfb3",
             "Author": "Halimzaki",
-            "Date": "2026-12-22T09:47:20Z"
+            "Date": "2026-12-24T07:48:47Z"
           },
           "Releases": [
+            {
+              "Id": "v1.0.2",
+              "Title": "Well of Souls Tiers 1.0.2",
+              "FilesAttached": [
+                "WellOfSoulsTiers-1.0.2.zip"
+              ],
+              "Description": "Built against OriathHub SDK 0.32.0.\n\nChanges:\n- Modifiers whose roll fits two tiers (such as added physical damage) now show the exact tier, or a range like T4-5, instead of \u0022?\u0022.\n- A stray mod id from a neighbouring row no longer overrides clear text.\n\nInstall: extract the zip into your OriathHub Plugins folder (gives Plugins\\WellOfSoulsTiers\\WellOfSoulsTiers.dll).\n\nSHA-256 (WellOfSoulsTiers-1.0.2.zip): B83F304792845BFFE4E6F38DC7206CB87D51E5E274832871CA6336245D44D553\nSHA-256 (WellOfSoulsTiers.dll): 9BBD0297514913640FED0733FEE50DBADA4DCDFDCCD6EA30DB39DF1A975928C1\n",
+              "Date": "2026-12-24T07:48:47Z",
+              "Prerelease": false
+            },
             {
               "Id": "v1.0.1",
               "Title": "Well of Souls Tiers 1.0.1",
@@ -943,6 +953,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-24T03:38:44.3294763Z",
+  "Updated": "2026-12-24T07:49:21.7145708Z",
   "ModelVersion": "1"
 }
