@@ -721,10 +721,10 @@
           "Location": "danthespal",
           "Name": "Sanctum",
           "LatestCommit": {
-            "Message": "1.1.2",
-            "Hash": "a586898e9031374fcde5b9f9ed469606f47c805f",
+            "Message": "1.2.0",
+            "Hash": "37ada38be82bc25ce5b54ac0dc94ec3013a21155",
             "Author": "danthespal",
-            "Date": "2026-12-24T10:06:23Z"
+            "Date": "2026-12-25T21:54:08Z"
           },
           "Releases": [],
           "Private": true
@@ -983,6 +983,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-25T20:16:22.6170398Z",
+  "Updated": "2026-12-25T21:54:31.6566339Z",
   "ModelVersion": "1"
 }
