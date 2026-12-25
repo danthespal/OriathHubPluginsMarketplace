@@ -114,10 +114,10 @@
           "Location": "danthespal",
           "Name": "Pathfinding",
           "LatestCommit": {
-            "Message": "1.1.0\n\nBuild against OriathHub.Sdk 0.23.0 (regenerated GameStats/Animation/InventoryName enums).\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "ee8b4942518b5daf5af3836eb54110ef7786f638",
+            "Message": "1.1.1",
+            "Hash": "f70196485760777b01e5e327cdf753af49b116f0",
             "Author": "danthespal",
-            "Date": "2026-12-12T10:13:10Z"
+            "Date": "2026-12-25T18:55:50Z"
           },
           "Releases": [],
           "Private": true
@@ -973,6 +973,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-25T18:55:12.5377518Z",
+  "Updated": "2026-12-25T18:56:17.5956401Z",
   "ModelVersion": "1"
 }
