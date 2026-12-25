@@ -51,10 +51,10 @@
           "Location": "danthespal",
           "Name": "NinjaPricer",
           "LatestCommit": {
-            "Message": "1.2.1",
-            "Hash": "08b85bc7f3237e27b367ebe3cb7cac29cde39952",
+            "Message": "1.2.2",
+            "Hash": "f39b7fa49085ac175b6f5b6d47ac12862129ed40",
             "Author": "danthespal",
-            "Date": "2026-12-22T20:08:07Z"
+            "Date": "2026-12-25T18:53:02Z"
           },
           "Releases": [],
           "Private": true
@@ -963,6 +963,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-25T17:54:30.895315Z",
+  "Updated": "2026-12-25T18:53:28.2774161Z",
   "ModelVersion": "1"
 }
