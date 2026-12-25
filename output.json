@@ -770,6 +770,16 @@
           },
           "Releases": [
             {
+              "Id": "0.6.0",
+              "Title": "KillCounter 0.6.0",
+              "FilesAttached": [
+                "KillCounter.zip"
+              ],
+              "Description": "",
+              "Date": "2026-12-17T09:06:22Z",
+              "Prerelease": false
+            },
+            {
               "Id": "0.5.2",
               "Title": "KillCounter 0.5.2",
               "FilesAttached": [
@@ -973,6 +983,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-25T18:57:49.5346798Z",
+  "Updated": "2026-12-25T20:15:32.4071035Z",
   "ModelVersion": "1"
 }
