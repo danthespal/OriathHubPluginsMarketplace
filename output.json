@@ -30,10 +30,10 @@
           "Location": "danthespal",
           "Name": "Radar",
           "LatestCommit": {
-            "Message": "1.4.6",
-            "Hash": "83414a1aec76b0abfd74fdf99b5d33bbfa5a4da1",
+            "Message": "1.4.7",
+            "Hash": "546d19cfb2a5287141edda1828f2a52bec975903",
             "Author": "danthespal",
-            "Date": "2026-12-24T10:53:01Z"
+            "Date": "2026-12-25T18:56:31Z"
           },
           "Releases": [],
           "Private": true
@@ -700,10 +700,10 @@
           "Location": "danthespal",
           "Name": "RitualWispFollow",
           "LatestCommit": {
-            "Message": "1.1.0\n\nBuild against OriathHub.Sdk 0.23.0 (regenerated GameStats/Animation/InventoryName enums).\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "7af27bf34d4f9c42fea7d8ec75dc8269569d4eb9",
+            "Message": "1.1.1",
+            "Hash": "4004a37833d57965211cea0fc72c7da8aa9b1bd6",
             "Author": "danthespal",
-            "Date": "2026-12-12T10:13:11Z"
+            "Date": "2026-12-25T18:56:49Z"
           },
           "Releases": [],
           "Private": true
@@ -973,6 +973,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-25T18:56:17.5956401Z",
+  "Updated": "2026-12-25T18:57:02.9751101Z",
   "ModelVersion": "1"
 }
