@@ -93,10 +93,10 @@
           "Location": "danthespal",
           "Name": "Atlas",
           "LatestCommit": {
-            "Message": "2.3.5",
-            "Hash": "495ebdc0b102366cd07141ea63fae8729264a46c",
+            "Message": "2.3.6",
+            "Hash": "58a3ff16ea75799fc864dbb0639165c65a4748db",
             "Author": "danthespal",
-            "Date": "2026-12-26T10:41:47Z"
+            "Date": "2026-12-26T11:38:10Z"
           },
           "Releases": [],
           "Private": true
@@ -762,10 +762,10 @@
           "Location": "danthespal",
           "Name": "ConquerorsBattleAssistant",
           "LatestCommit": {
-            "Message": "Merge branch \u0027main\u0027 of https://github.com/danthespal/ConquerorsBattleAssistant",
-            "Hash": "0d7c7dd84b90b5d129feff1c3ee0203e260a84ec",
+            "Message": "1.0.1",
+            "Hash": "fd9c84b3926513e81e6aaac8a2fa54c4b1e87be2",
             "Author": "danthespal",
-            "Date": "2026-12-26T10:42:11Z"
+            "Date": "2026-12-26T11:38:21Z"
           },
           "Releases": [],
           "Private": true
@@ -1003,6 +1003,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-26T10:43:15.9264294Z",
+  "Updated": "2026-12-26T11:38:46.8737973Z",
   "ModelVersion": "1"
 }
