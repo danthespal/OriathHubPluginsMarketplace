@@ -370,6 +370,16 @@
           },
           "Releases": [
             {
+              "Id": "0.6.6",
+              "Title": "Waystones 0.6.6",
+              "FilesAttached": [
+                "Waystones.zip"
+              ],
+              "Description": "",
+              "Date": "2026-07-01T16:22:11Z",
+              "Prerelease": false
+            },
+            {
               "Id": "0.6.5",
               "Title": "Waystones 0.6.5",
               "FilesAttached": [
@@ -993,6 +1003,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-26T08:25:02.5039232Z",
+  "Updated": "2026-12-26T08:49:01.8572645Z",
   "ModelVersion": "1"
 }
