@@ -762,10 +762,10 @@
           "Location": "danthespal",
           "Name": "ConquerorsBattleAssistant",
           "LatestCommit": {
-            "Message": "0.6.1",
-            "Hash": "a1b3e4cdbc754d0901c8816103525dc056237f68",
+            "Message": "Delete README.md",
+            "Hash": "1ce69db4cf5294bf87e91a138f9aaf8ee5b6f8c0",
             "Author": "danthespal",
-            "Date": "2026-12-24T09:44:21Z"
+            "Date": "2026-12-26T10:09:53Z"
           },
           "Releases": [],
           "Private": true
@@ -1003,6 +1003,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-26T08:49:50.8411389Z",
+  "Updated": "2026-12-26T10:10:17.7283748Z",
   "ModelVersion": "1"
 }
