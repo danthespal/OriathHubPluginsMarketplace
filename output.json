@@ -266,6 +266,16 @@
           },
           "Releases": [
             {
+              "Id": "0.3.2",
+              "Title": "ExpMeter 0.3.2",
+              "FilesAttached": [
+                "ExpMeter.zip"
+              ],
+              "Description": "",
+              "Date": "2026-07-13T08:20:02Z",
+              "Prerelease": false
+            },
+            {
               "Id": "0.3.1",
               "Title": "ExpMeter 0.3.1",
               "FilesAttached": [
@@ -983,6 +993,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-26T03:17:19.7892638Z",
+  "Updated": "2026-12-26T08:24:14.6232081Z",
   "ModelVersion": "1"
 }
