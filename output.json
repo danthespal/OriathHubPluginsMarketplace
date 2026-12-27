@@ -142,6 +142,16 @@
           },
           "Releases": [
             {
+              "Id": "1.2.5",
+              "Title": "Expedition 1.2.5",
+              "FilesAttached": [
+                "Expedition.zip"
+              ],
+              "Description": "",
+              "Date": "2026-09-18T10:52:56Z",
+              "Prerelease": false
+            },
+            {
               "Id": "1.2.4",
               "Title": "Expedition 1.2.4",
               "FilesAttached": [
@@ -482,6 +492,16 @@
             "Date": "2026-09-10T12:31:28Z"
           },
           "Releases": [
+            {
+              "Id": "v1.5.3",
+              "Title": "RunePricer v1.5.3",
+              "FilesAttached": [
+                "RunePricer.zip"
+              ],
+              "Description": "",
+              "Date": "2026-09-10T12:31:28Z",
+              "Prerelease": false
+            },
             {
               "Id": "v1.5.2",
               "Title": "RunePricer v1.5.2",
@@ -1003,6 +1023,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-27T00:03:33.5474191Z",
+  "Updated": "2026-12-27T00:34:13.3114129Z",
   "ModelVersion": "1"
 }
