@@ -9,10 +9,10 @@
           "Location": "danthespal",
           "Name": "HealthBars",
           "LatestCommit": {
-            "Message": "1.3.7",
-            "Hash": "e75296d2e80ef95cbb39fb74475389c5dc3df814",
+            "Message": "1.3.8",
+            "Hash": "ef429ff1f3824b28ae8fbf89042e19561d53c03e",
             "Author": "danthespal",
-            "Date": "2026-12-24T10:05:56Z"
+            "Date": "2026-12-27T00:01:49Z"
           },
           "Releases": [],
           "Private": true
@@ -72,10 +72,10 @@
           "Location": "danthespal",
           "Name": "AutoHotKeyTrigger",
           "LatestCommit": {
-            "Message": "2.0.1",
-            "Hash": "d9c560855f5328ae8a4f6ad6d3d70e55891c8a9b",
+            "Message": "2.0.2",
+            "Hash": "885606df2bd1c323f74c0e7cac777b0329bf23e7",
             "Author": "danthespal",
-            "Date": "2026-12-22T20:09:06Z"
+            "Date": "2026-12-27T00:01:20Z"
           },
           "Releases": [],
           "Private": true
@@ -1003,6 +1003,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-26T23:58:17.2398836Z",
+  "Updated": "2026-12-27T00:01:52.8899922Z",
   "ModelVersion": "1"
 }
