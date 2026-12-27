@@ -338,6 +338,16 @@
           },
           "Releases": [
             {
+              "Id": "0.7.2",
+              "Title": "Ritual 0.7.2",
+              "FilesAttached": [
+                "Ritual.zip"
+              ],
+              "Description": "",
+              "Date": "2026-07-13T07:51:48Z",
+              "Prerelease": false
+            },
+            {
               "Id": "0.7.1",
               "Title": "Ritual 0.7.1",
               "FilesAttached": [
@@ -1033,6 +1043,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-27T17:57:29.7160043Z",
+  "Updated": "2026-12-27T17:58:23.2641927Z",
   "ModelVersion": "1"
 }
