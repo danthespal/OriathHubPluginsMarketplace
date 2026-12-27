@@ -1041,29 +1041,8 @@
       ],
       "Description": "Shows the tier of each modifier the Well of Souls offers.",
       "EndorsedAuthor": "Halimzaki"
-    },
-    {
-      "Name": "AmanamuVoidAlert",
-      "OriginalAuthor": "Mescu",
-      "Forks": [
-        {
-          "Author": "elmagow",
-          "Location": "elmagow",
-          "Name": "AmanamuVoidAlert",
-          "LatestCommit": {
-            "Message": "Amanamu Void Alert 1.0.3\n\nOriginal plugin by 1k4ru5g3. OriathHub port by Mescu.\n\nCo-Authored-By: Claude Opus 5.6 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "3ea22c01ed06efe137ba458826d6372ea81b4d1d",
-            "Author": "elmagow",
-            "Date": "2026-12-27T17:18:37Z"
-          },
-          "Releases": [],
-          "Private": true
-        }
-      ],
-      "Description": "Marks Amanamu\u0027s Void abyss monsters and shows whether they are still in their void cloud.",
-      "EndorsedAuthor": "elmagow"
     }
   ],
-  "Updated": "2026-12-27T18:05:03.3855806Z",
+  "Updated": "2026-12-27T18:19:58.6218078Z",
   "ModelVersion": "1"
 }
