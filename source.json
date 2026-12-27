@@ -302,20 +302,6 @@
       ],
       "Description": "Shows the tier of each modifier the Well of Souls offers.",
       "EndorsedAuthor": "Halimzaki"
-    },
-    {
-      "Name": "AmanamuVoidAlert",
-      "OriginalAuthor": "Mescu",
-      "Repositories": [
-        {
-          "Author": "elmagow",
-          "Name": "AmanamuVoidAlert",
-          "Branch": "main",
-          "Location": "elmagow"
-        }
-      ],
-      "Description": "Marks Amanamu's Void abyss monsters and shows whether they are still in their void cloud.",
-      "EndorsedAuthor": "elmagow"
     }
   ]
 }
