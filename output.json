@@ -30,10 +30,10 @@
           "Location": "danthespal",
           "Name": "Radar",
           "LatestCommit": {
-            "Message": "1.4.8",
-            "Hash": "dc2c28a007d77d9817c7952665e3e97d7528fbe6",
+            "Message": "1.4.9",
+            "Hash": "53c8aaae1de9e9772c71c9bd25c0f7c71e57f991",
             "Author": "danthespal",
-            "Date": "2026-12-26T10:42:32Z"
+            "Date": "2026-12-27T00:02:35Z"
           },
           "Releases": [],
           "Private": true
@@ -114,10 +114,10 @@
           "Location": "danthespal",
           "Name": "Pathfinding",
           "LatestCommit": {
-            "Message": "1.1.1",
-            "Hash": "f70196485760777b01e5e327cdf753af49b116f0",
+            "Message": "1.1.2",
+            "Hash": "e5dc8db8f19b52e41e6dc502017c74edec1e7913",
             "Author": "danthespal",
-            "Date": "2026-12-25T18:55:50Z"
+            "Date": "2026-12-27T00:02:21Z"
           },
           "Releases": [],
           "Private": true
@@ -720,10 +720,10 @@
           "Location": "danthespal",
           "Name": "RitualWispFollow",
           "LatestCommit": {
-            "Message": "1.1.1",
-            "Hash": "4004a37833d57965211cea0fc72c7da8aa9b1bd6",
+            "Message": "1.1.2",
+            "Hash": "7fb53bc06307bf92064a4fca5b504ee2a91546c4",
             "Author": "danthespal",
-            "Date": "2026-12-25T18:56:49Z"
+            "Date": "2026-12-27T00:02:49Z"
           },
           "Releases": [],
           "Private": true
@@ -1003,6 +1003,6 @@
       "EndorsedAuthor": "Halimzaki"
     }
   ],
-  "Updated": "2026-12-27T00:01:52.8899922Z",
+  "Updated": "2026-12-27T00:02:45.1347114Z",
   "ModelVersion": "1"
 }
