@@ -142,6 +142,16 @@
           },
           "Releases": [
             {
+              "Id": "1.2.6",
+              "Title": "Expedition 1.2.6",
+              "FilesAttached": [
+                "Expedition.zip"
+              ],
+              "Description": "",
+              "Date": "2026-09-18T10:52:56Z",
+              "Prerelease": false
+            },
+            {
               "Id": "1.2.5",
               "Title": "Expedition 1.2.5",
               "FilesAttached": [
@@ -1094,6 +1104,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-28T15:19:15.3336016Z",
+  "Updated": "2026-12-28T18:37:48.4640167Z",
   "ModelVersion": "1"
 }
