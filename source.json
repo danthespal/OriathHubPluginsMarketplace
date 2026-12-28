@@ -316,6 +316,20 @@
       ],
       "Description": "Marks Amanamu's Void abyss monsters and shows whether they are still in their void cloud.",
       "EndorsedAuthor": "elmagow"
+    },
+    {
+      "Name": "TempleSolver",
+      "OriginalAuthor": "Bandito",
+      "Repositories": [
+        {
+          "Author": "Cavad",
+          "Name": "TempleSolver",
+          "Branch": "main",
+          "Location": "Cavad"
+        }
+      ],
+      "Description": "It reads the Vaal Temple console from the screen and shows where to place your room cards and medallions.",
+      "EndorsedAuthor": "Cavad"
     }
   ]
 }
