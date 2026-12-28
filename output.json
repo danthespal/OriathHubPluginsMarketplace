@@ -93,10 +93,10 @@
           "Location": "danthespal",
           "Name": "Atlas",
           "LatestCommit": {
-            "Message": "2.3.6",
-            "Hash": "58a3ff16ea75799fc864dbb0639165c65a4748db",
+            "Message": "2.3.7",
+            "Hash": "1f586d81381c95fc8b53fcdbafd1accc59047980",
             "Author": "danthespal",
-            "Date": "2026-12-26T11:38:10Z"
+            "Date": "2026-12-28T18:37:55Z"
           },
           "Releases": [],
           "Private": true
@@ -812,10 +812,10 @@
           "Location": "danthespal",
           "Name": "ConquerorsBattleAssistant",
           "LatestCommit": {
-            "Message": "1.0.1",
-            "Hash": "fd9c84b3926513e81e6aaac8a2fa54c4b1e87be2",
+            "Message": "1.0.2",
+            "Hash": "ed32eb555ba3a6d1b0c46595db504baafd543a92",
             "Author": "danthespal",
-            "Date": "2026-12-26T11:38:21Z"
+            "Date": "2026-12-28T18:38:13Z"
           },
           "Releases": [],
           "Private": true
@@ -1104,6 +1104,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-28T18:37:48.4640167Z",
+  "Updated": "2026-12-28T18:38:59.9492706Z",
   "ModelVersion": "1"
 }
