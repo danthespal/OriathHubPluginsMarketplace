@@ -1051,12 +1051,21 @@
           "Location": "elmagow",
           "Name": "AmanamuVoidAlert",
           "LatestCommit": {
-            "Message": "Amanamu Void Alert 1.0.3\n\nOriginal plugin by 1k4ru5g3. OriathHub port by Mescu.\n\nCo-Authored-By: Claude Opus 5.6 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "3ea22c01ed06efe137ba458826d6372ea81b4d1d",
+            "Message": "Amanamu Void Alert 1.5.0\n\nMarks all 17 abyss modifiers (only Amanamu\u0027s Void is ticked at first), adds a\nvoice alert, puts the settings in tabs, hides the markers behind game menus and\nshows the edge arrow also while the monster is on screen.\n\nFixes: modifiers gained later are found, monsters that only pass through a void\ncloud lose their marker, an unknown cloud state is shown as unknown, and a\npause no longer makes markers expire.\n\nOriginal plugin by 1k4ru5g3, now maintained by POEFixer. OriathHub port by Mescu.\n\nCo-Authored-By: Claude \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "e3e8988fb788cc53f932082e2b12681a47b1d545",
             "Author": "elmagow",
-            "Date": "2026-12-27T17:18:37Z"
+            "Date": "2026-12-28T15:16:31Z"
           },
-          "Releases": [],
+          "Releases": [
+            {
+              "Id": "1.5.0",
+              "Title": "Amanamu Void Alert 1.5.0",
+              "FilesAttached": [],
+              "Description": "The plugin now covers every abyss modifier, not just Amanamu\u0027s Void, and can speak when it finds a monster.\n\n## New\n\n- **All 17 abyss modifiers.** Choose which monsters get marked: Amanamu\u0027s Void, Kurgal\u0027s Last Gasp, Ulaman\u0027s Legion and the 14 Abyssal modifiers. Only Amanamu\u0027s Void is ticked at first.\n- **Voice alert.** Windows text to speech says a text of your choice when a monster is found, with a separate text and Test button for Amanamu, Kurgal and Ulaman. You can also have the Abyssal modifiers spoken by name. Volume, speed and the pause between alerts are adjustable.\n- **Settings in tabs.** Monsters, Voice, Markers, Look, Visibility and Detection.\n- **Markers hide while a game menu is open**, such as a side panel, the skill tree or the atlas.\n\n## Changed\n\n- The arrow at the screen edge now also shows while the monster is on screen. For the old behaviour, tick \u0022Only while the monster is off screen\u0022.\n- Labels use the names from the game. A monster with several ticked modifiers lists all of them.\n- Kurgal, Ulaman and the Abyssal modifiers have their own colours.\n- When more than 24 monsters could be marked, those with a Lichborn modifier come first, then the nearest.\n\n## Fixed\n\n- A rare monster that gains a modifier later is now found.\n- Another monster that walks through a void cloud no longer keeps an Amanamu marker.\n- When the cloud state can\u0027t be read yet, the marker is grey instead of green.\n- Markers no longer expire while the game is paused with the Esc menu.\n\n## Good to know\n\n- Your settings are kept.\n- The voice alert is on after the update. To turn it off, untick \u0022Speak when a monster is found\u0022.\n- Markers can\u0027t hide behind menus in controller mode, because OriathHub can\u0027t detect open menus there yet.\n- Needs OriathHub with SDK 0.44.0 or newer.\n\nOriginal plugin by 1k4ru5g3, now maintained by POEFixer. OriathHub port by Mescu.\n",
+              "Date": "2026-12-28T15:16:31Z",
+              "Prerelease": false
+            }
+          ],
           "Private": true
         }
       ],
@@ -1085,6 +1094,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-28T08:46:52.2219913Z",
+  "Updated": "2026-12-28T15:17:24.1288162Z",
   "ModelVersion": "1"
 }
