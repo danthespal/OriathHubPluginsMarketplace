@@ -1062,8 +1062,29 @@
       ],
       "Description": "Marks Amanamu\u0027s Void abyss monsters and shows whether they are still in their void cloud.",
       "EndorsedAuthor": "elmagow"
+    },
+    {
+      "Name": "TempleSolver",
+      "OriginalAuthor": "Bandito",
+      "Forks": [
+        {
+          "Author": "Cavad",
+          "Location": "Cavad",
+          "Name": "TempleSolver",
+          "LatestCommit": {
+            "Message": "Temple Solver 1.6.3: built with OriathHub SDK 0.43.0\n\nCo-Authored-By: Claude Opus 5.6 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "f85e2da14a9a770f81af45e08129670a0af99b27",
+            "Author": "Cavad",
+            "Date": "2026-12-26T14:23:04Z"
+          },
+          "Releases": [],
+          "Private": true
+        }
+      ],
+      "Description": "It reads the Vaal Temple console from the screen and shows where to place your room cards and medallions.",
+      "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-28T01:34:48.0722101Z",
+  "Updated": "2026-12-28T07:54:29.332174Z",
   "ModelVersion": "1"
 }
