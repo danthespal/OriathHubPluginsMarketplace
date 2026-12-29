@@ -348,6 +348,16 @@
           },
           "Releases": [
             {
+              "Id": "0.7.3",
+              "Title": "Ritual 0.7.3",
+              "FilesAttached": [
+                "Ritual.zip"
+              ],
+              "Description": "",
+              "Date": "2026-07-13T07:51:48Z",
+              "Prerelease": false
+            },
+            {
               "Id": "0.7.2",
               "Title": "Ritual 0.7.2",
               "FilesAttached": [
@@ -1114,6 +1124,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-29T13:52:55.3108427Z",
+  "Updated": "2026-12-29T16:47:49.0007798Z",
   "ModelVersion": "1"
 }
