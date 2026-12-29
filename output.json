@@ -964,6 +964,16 @@
           },
           "Releases": [
             {
+              "Id": "0.4.5",
+              "Title": "Stashie 0.4.5",
+              "FilesAttached": [
+                "Stashie.zip"
+              ],
+              "Description": "",
+              "Date": "2026-12-20T13:48:46Z",
+              "Prerelease": false
+            },
+            {
               "Id": "0.4.3",
               "Title": "Stashie 0.4.3",
               "FilesAttached": [
@@ -1124,6 +1134,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-29T16:48:47.5568938Z",
+  "Updated": "2026-12-29T18:00:09.1039305Z",
   "ModelVersion": "1"
 }
