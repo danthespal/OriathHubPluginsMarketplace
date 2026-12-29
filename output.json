@@ -420,6 +420,16 @@
           },
           "Releases": [
             {
+              "Id": "0.7.1",
+              "Title": "Waystones 0.7.1",
+              "FilesAttached": [
+                "Waystones.zip"
+              ],
+              "Description": "",
+              "Date": "2026-07-01T16:22:11Z",
+              "Prerelease": false
+            },
+            {
               "Id": "0.7.0",
               "Title": "Waystones 0.7.0",
               "FilesAttached": [
@@ -1134,6 +1144,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-29T18:01:13.4925062Z",
+  "Updated": "2026-12-29T18:12:00.591278Z",
   "ModelVersion": "1"
 }
