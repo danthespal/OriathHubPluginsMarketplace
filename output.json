@@ -254,6 +254,16 @@
           },
           "Releases": [
             {
+              "Id": "0.3.0",
+              "Title": "Notify 0.3.0",
+              "FilesAttached": [
+                "Notify.zip"
+              ],
+              "Description": "",
+              "Date": "2026-07-13T17:26:58Z",
+              "Prerelease": false
+            },
+            {
               "Id": "0.2.1",
               "Title": "Notify 0.2.1",
               "FilesAttached": [
@@ -1212,6 +1222,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T15:15:28.6021099Z",
+  "Updated": "2026-12-30T15:33:01.1557346Z",
   "ModelVersion": "1"
 }
