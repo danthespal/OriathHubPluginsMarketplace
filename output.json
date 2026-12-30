@@ -583,6 +583,16 @@
           },
           "Releases": [
             {
+              "Id": "v1.6.1",
+              "Title": "RunePricer v1.6.1",
+              "FilesAttached": [
+                "RunePricer.zip"
+              ],
+              "Description": "",
+              "Date": "2026-09-10T12:31:28Z",
+              "Prerelease": false
+            },
+            {
               "Id": "v1.6.0",
               "Title": "RunePricer v1.6.0",
               "FilesAttached": [
@@ -1173,6 +1183,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T12:28:39.4227348Z",
+  "Updated": "2026-12-30T12:38:09.8479759Z",
   "ModelVersion": "1"
 }
