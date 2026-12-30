@@ -1190,10 +1190,10 @@
           "Location": "Cavad",
           "Name": "TempleSolver",
           "LatestCommit": {
-            "Message": "Temple Solver 1.6.3: built with OriathHub SDK 0.43.0\n\nCo-Authored-By: Claude Opus 5.6 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "f85e2da14a9a770f81af45e08129670a0af99b27",
+            "Message": "Temple Solver 1.7.0: built with OriathHub SDK 1.0.0, and the panel moved to the plugin\u0027s Dashboard\n\nThe SDK no longer allows plugins to open ImGui windows, and describes settings as lists. The panel is now the\nDashboard of the plugin\u0027s page, and the settings use the new components. Releases only have the source code.\n\nCo-Authored-By: Claude Opus 5.6 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "fb5d582a0cc37a1c856f69f9c6e49b5c58359430",
             "Author": "Cavad",
-            "Date": "2026-12-26T14:23:04Z"
+            "Date": "2026-12-30T15:09:38Z"
           },
           "Releases": [],
           "Private": true
@@ -1203,6 +1203,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T14:47:41.5716328Z",
+  "Updated": "2026-12-30T15:10:04.6047731Z",
   "ModelVersion": "1"
 }
