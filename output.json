@@ -296,6 +296,16 @@
           },
           "Releases": [
             {
+              "Id": "0.4.0",
+              "Title": "ExpMeter 0.4.0",
+              "FilesAttached": [
+                "ExpMeter.zip"
+              ],
+              "Description": "",
+              "Date": "2026-07-13T08:20:02Z",
+              "Prerelease": false
+            },
+            {
               "Id": "0.3.3",
               "Title": "ExpMeter 0.3.3",
               "FilesAttached": [
@@ -1174,6 +1184,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T11:36:45.9471668Z",
+  "Updated": "2026-12-30T11:42:26.1926937Z",
   "ModelVersion": "1"
 }
