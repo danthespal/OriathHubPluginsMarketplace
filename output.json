@@ -1170,12 +1170,20 @@
           "Location": "elmagow",
           "Name": "AmanamuVoidAlert",
           "LatestCommit": {
-            "Message": "Credit the original author in the README",
-            "Hash": "10a4cc9d9368dd01b5cdfc0c655febeac9adaf6f",
+            "Message": "Monsters Modifiers Alerts 2.1.0",
+            "Hash": "fc24e3c1ef858b2360038aa2105c403c1041eac3",
             "Author": "elmagow",
-            "Date": "2026-12-28T15:18:01Z"
+            "Date": "2026-12-30T17:10:45Z"
           },
           "Releases": [
+            {
+              "Id": "2.1.0",
+              "Title": "Monsters Modifiers Alerts 2.1.0",
+              "FilesAttached": [],
+              "Description": "Amanamu Void Alert is now Monsters Modifiers Alerts. It covers every game mechanic, not only the Abyss.\n\n**Needs OriathHub 2.5.0 or newer.** Restart OriathHub first, so that it updates itself.\n\n## New\n\n- **222 modifiers** of rare monsters, Abyss, Expedition runes, Essences, Delirium, Azmeri spirits, corrupted monsters and Sanguar.\n- **Rogue Exiles, bosses and other unique monsters** can be marked too.\n- **A description** under almost every modifier.\n- **A colour and a voice for each mechanic.** Any single modifier can have its own colour and text.\n- **Dashboard** with the monsters marked now, and the modifiers that monsters around you had. When a game patch adds a modifier, turn it on there.\n- All settings are in the new OriathHub window.\n\n## Changed\n\n- The plugin has a new name. In the Marketplace and in the Plugins folder it is still AmanamuVoidAlert.\n- A monster is marked as Amanamu\u0027s only when it has the modifier. Others that walk through its cloud no longer give a false alert.\n\n## Good to know\n\n- Your settings are kept. After the update only the Abyss modifiers you had are on. Turn on others under Settings, Modifiers.\n- Not every modifier has been seen in the game yet, Delirium and Sanguar in particular.\n\nOriginal plugin by 1k4ru5g3. OriathHub port and the other mechanics by Mescu.\n",
+              "Date": "2026-12-30T17:10:45Z",
+              "Prerelease": false
+            },
             {
               "Id": "1.5.0",
               "Title": "Amanamu Void Alert 1.5.0",
@@ -1222,6 +1230,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T15:34:00.3755484Z",
+  "Updated": "2026-12-30T17:15:48.0501735Z",
   "ModelVersion": "1"
 }
