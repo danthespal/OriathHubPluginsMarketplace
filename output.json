@@ -575,10 +575,10 @@
           "Location": "tntuyen",
           "Name": "AutoPot",
           "LatestCommit": {
-            "Message": "feat: port AutoPot to OriathHub SDK 1.0.0 (v2.0.0)\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "5f6270411267a74b07fe3055c165481615df6ca3",
+            "Message": "feat: AutoPot 2.0.1 \u2013 SDK 1.0 polish\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "e18704646579c2d1a4bb5b2cff4fbfdf04a1cc4c",
             "Author": "tntuyen",
-            "Date": "2026-12-30T17:30:38Z"
+            "Date": "2026-12-30T20:24:35Z"
           },
           "Releases": [],
           "Private": false
@@ -1230,6 +1230,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T20:17:08.8582858Z",
+  "Updated": "2026-12-30T20:24:34.1847911Z",
   "ModelVersion": "1"
 }
