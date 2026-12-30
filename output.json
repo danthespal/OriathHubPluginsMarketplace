@@ -1195,7 +1195,16 @@
             "Author": "Cavad",
             "Date": "2026-12-30T15:09:38Z"
           },
-          "Releases": [],
+          "Releases": [
+            {
+              "Id": "v1.7.0",
+              "Title": "Temple Solver v1.7.0",
+              "FilesAttached": [],
+              "Description": "- Built with OriathHub SDK 1.0.0. It needs OriathHub 2.5.0 or newer: an older one does not load this version, and a newer one does not load the versions before it.\n- The panel over the game is gone, as OriathHub no longer allows plugins to open windows there. Everything it showed is now on the Dashboard of the plugin\u0027s page in the OriathHub window: what to place, the medallions, the bonuses, the rewards of the Architect, and changing the temple by hand. The overlay on the Temple Console stays as it was.\n- F9 has no use any more. F7 still scans, and F8 shows or hides the overlay.\n- The settings are drawn by OriathHub in its own style. Yours are kept.\n- When the OriathHub window covers part of the temple during a scan, the warning says so, and cards behind it are not taken for used.\n- Releases only have the source code now.\r\n",
+              "Date": "2026-12-30T15:09:38Z",
+              "Prerelease": false
+            }
+          ],
           "Private": true
         }
       ],
@@ -1203,6 +1212,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T15:10:04.6047731Z",
+  "Updated": "2026-12-30T15:15:28.6021099Z",
   "ModelVersion": "1"
 }
