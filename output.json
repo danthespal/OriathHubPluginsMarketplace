@@ -861,10 +861,10 @@
           "Location": "danthespal",
           "Name": "Sanctum",
           "LatestCommit": {
-            "Message": "1.2.0",
-            "Hash": "37ada38be82bc25ce5b54ac0dc94ec3013a21155",
+            "Message": "1.3.0",
+            "Hash": "41d463f04920e39164732a08030140e301c2d1a9",
             "Author": "danthespal",
-            "Date": "2026-12-25T21:54:08Z"
+            "Date": "2026-12-30T11:46:26Z"
           },
           "Releases": [],
           "Private": true
@@ -1184,6 +1184,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T11:43:27.9512544Z",
+  "Updated": "2026-12-30T11:46:52.2337968Z",
   "ModelVersion": "1"
 }
