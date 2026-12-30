@@ -291,7 +291,7 @@
       "EndorsedAuthor": "Halimzaki"
     },
     {
-      "Name": "AmanamuVoidAlert",
+      "Name": "MonstersModifiersAlerts",
       "OriginalAuthor": "Mescu",
       "Repositories": [
         {
@@ -301,7 +301,7 @@
           "Location": "elmagow"
         }
       ],
-      "Description": "Marks Amanamu's Void abyss monsters and shows whether they are still in their void cloud.",
+      "Description": "Marks and announces bosses, Rogue Exiles and monsters with the modifiers you choose: 222 modifiers from every game mechanic, including Amanamu's Void.",
       "EndorsedAuthor": "elmagow"
     },
     {
