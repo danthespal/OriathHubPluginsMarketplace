@@ -889,6 +889,16 @@
           },
           "Releases": [
             {
+              "Id": "0.7.0",
+              "Title": "KillCounter 0.7.0",
+              "FilesAttached": [
+                "KillCounter.zip"
+              ],
+              "Description": "",
+              "Date": "2026-12-17T09:06:22Z",
+              "Prerelease": false
+            },
+            {
               "Id": "0.6.0",
               "Title": "KillCounter 0.6.0",
               "FilesAttached": [
@@ -1163,6 +1173,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T11:57:09.3604002Z",
+  "Updated": "2026-12-30T12:25:34.9598794Z",
   "ModelVersion": "1"
 }
