@@ -1162,7 +1162,7 @@
       "EndorsedAuthor": "Halimzaki"
     },
     {
-      "Name": "MonstersModifiersAlerts",
+      "Name": "AmanamuVoidAlert",
       "OriginalAuthor": "Mescu",
       "Forks": [
         {
@@ -1230,6 +1230,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T20:13:48.042135Z",
+  "Updated": "2026-12-30T20:17:08.8582858Z",
   "ModelVersion": "1"
 }
