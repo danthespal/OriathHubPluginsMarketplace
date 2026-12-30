@@ -575,10 +575,10 @@
           "Location": "tntuyen",
           "Name": "AutoPot",
           "LatestCommit": {
-            "Message": "Merge pull request #3 from MrOneD/fix-es-dc\n\nImprove auto-disconnect reliability with retries and pause automation\u2026",
-            "Hash": "44c9c313725fb48606960936a7966f034c316397",
+            "Message": "feat: port AutoPot to OriathHub SDK 1.0.0 (v2.0.0)\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "5f6270411267a74b07fe3055c165481615df6ca3",
             "Author": "tntuyen",
-            "Date": "2026-12-19T10:56:12Z"
+            "Date": "2026-12-30T17:30:38Z"
           },
           "Releases": [],
           "Private": false
@@ -1162,7 +1162,7 @@
       "EndorsedAuthor": "Halimzaki"
     },
     {
-      "Name": "AmanamuVoidAlert",
+      "Name": "MonstersModifiersAlerts",
       "OriginalAuthor": "Mescu",
       "Forks": [
         {
@@ -1196,7 +1196,7 @@
           "Private": true
         }
       ],
-      "Description": "Marks Amanamu\u0027s Void abyss monsters and shows whether they are still in their void cloud.",
+      "Description": "Marks and announces bosses, Rogue Exiles and monsters with the modifiers you choose: 222 modifiers from every game mechanic, including Amanamu\u0027s Void.",
       "EndorsedAuthor": "elmagow"
     },
     {
@@ -1230,6 +1230,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T17:16:45.9552315Z",
+  "Updated": "2026-12-30T20:13:48.042135Z",
   "ModelVersion": "1"
 }
