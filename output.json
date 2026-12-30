@@ -114,10 +114,10 @@
           "Location": "danthespal",
           "Name": "Pathfinding",
           "LatestCommit": {
-            "Message": "1.1.2",
-            "Hash": "e5dc8db8f19b52e41e6dc502017c74edec1e7913",
+            "Message": "1.2.0",
+            "Hash": "c2d737d37646909e27da61f4fab390b3d8e8112c",
             "Author": "danthespal",
-            "Date": "2026-12-27T00:02:21Z"
+            "Date": "2026-12-30T11:50:54Z"
           },
           "Releases": [],
           "Private": true
@@ -1184,6 +1184,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T11:46:52.2337968Z",
+  "Updated": "2026-12-30T11:51:27.1723772Z",
   "ModelVersion": "1"
 }
