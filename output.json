@@ -72,10 +72,10 @@
           "Location": "danthespal",
           "Name": "AutoHotKeyTrigger",
           "LatestCommit": {
-            "Message": "2.0.2",
-            "Hash": "885606df2bd1c323f74c0e7cac777b0329bf23e7",
+            "Message": "2.1.0",
+            "Hash": "a761cebd1e921bc7e457044ba1790003ae115522",
             "Author": "danthespal",
-            "Date": "2026-12-27T00:01:20Z"
+            "Date": "2026-12-30T11:09:20Z"
           },
           "Releases": [],
           "Private": true
@@ -1144,6 +1144,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T10:56:28.3358486Z",
+  "Updated": "2026-12-30T11:09:53.9850621Z",
   "ModelVersion": "1"
 }
