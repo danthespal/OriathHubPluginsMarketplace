@@ -9,10 +9,10 @@
           "Location": "danthespal",
           "Name": "HealthBars",
           "LatestCommit": {
-            "Message": "1.4.0",
-            "Hash": "02018e208f4ff174ec3bbfe02717f1f9d1c5c90b",
+            "Message": "Update OriathHub.Sdk.1.0.0.nupkg",
+            "Hash": "8e8930d629531bae1982def478ba718ace01a3d8",
             "Author": "danthespal",
-            "Date": "2026-12-30T10:17:19Z"
+            "Date": "2026-12-30T12:27:23Z"
           },
           "Releases": [],
           "Private": true
@@ -93,10 +93,10 @@
           "Location": "danthespal",
           "Name": "Atlas",
           "LatestCommit": {
-            "Message": "2.4.0",
-            "Hash": "9f7911b9b1ca35fcdd987b6cda72c46b9d8b6d43",
+            "Message": "Update OriathHub.Sdk.1.0.0.nupkg",
+            "Hash": "babd3ebce6c4ea2084e6260df413af351729c075",
             "Author": "danthespal",
-            "Date": "2026-12-30T10:17:03Z"
+            "Date": "2026-12-30T12:27:10Z"
           },
           "Releases": [],
           "Private": true
@@ -1173,6 +1173,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T12:26:28.6820448Z",
+  "Updated": "2026-12-30T12:27:49.8804624Z",
   "ModelVersion": "1"
 }
