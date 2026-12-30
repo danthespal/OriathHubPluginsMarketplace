@@ -832,27 +832,6 @@
       "EndorsedAuthor": "Skrip"
     },
     {
-      "Name": "RitualWispFollow",
-      "OriginalAuthor": "danthespal",
-      "Forks": [
-        {
-          "Author": "danthespal",
-          "Location": "danthespal",
-          "Name": "RitualWispFollow",
-          "LatestCommit": {
-            "Message": "1.1.2",
-            "Hash": "7fb53bc06307bf92064a4fca5b504ee2a91546c4",
-            "Author": "danthespal",
-            "Date": "2026-12-27T00:02:49Z"
-          },
-          "Releases": [],
-          "Private": true
-        }
-      ],
-      "Description": "",
-      "EndorsedAuthor": "danthespal"
-    },
-    {
       "Name": "Sanctum",
       "OriginalAuthor": "danthespal",
       "Forks": [
@@ -1184,6 +1163,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T11:51:27.1723772Z",
+  "Updated": "2026-12-30T11:57:09.3604002Z",
   "ModelVersion": "1"
 }
