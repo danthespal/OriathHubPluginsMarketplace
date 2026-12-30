@@ -348,6 +348,16 @@
           },
           "Releases": [
             {
+              "Id": "0.8.0",
+              "Title": "Ritual 0.8.0",
+              "FilesAttached": [
+                "Ritual.zip"
+              ],
+              "Description": "",
+              "Date": "2026-07-13T07:51:48Z",
+              "Prerelease": false
+            },
+            {
               "Id": "0.7.3",
               "Title": "Ritual 0.7.3",
               "FilesAttached": [
@@ -842,10 +852,10 @@
           "Location": "danthespal",
           "Name": "ConquerorsBattleAssistant",
           "LatestCommit": {
-            "Message": "1.0.2",
-            "Hash": "ed32eb555ba3a6d1b0c46595db504baafd543a92",
+            "Message": "1.1.0",
+            "Hash": "874bdcc067036d16b935120d8ce39cc16318e9b9",
             "Author": "danthespal",
-            "Date": "2026-12-28T18:38:13Z"
+            "Date": "2026-12-30T11:11:57Z"
           },
           "Releases": [],
           "Private": true
@@ -1144,6 +1154,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T11:09:53.9850621Z",
+  "Updated": "2026-12-30T11:12:30.2810388Z",
   "ModelVersion": "1"
 }
