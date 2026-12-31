@@ -460,6 +460,16 @@
           },
           "Releases": [
             {
+              "Id": "0.8.2",
+              "Title": "Waystones 0.8.2",
+              "FilesAttached": [
+                "Waystones.zip"
+              ],
+              "Description": "",
+              "Date": "2026-07-01T16:22:11Z",
+              "Prerelease": false
+            },
+            {
               "Id": "0.8.0",
               "Title": "Waystones 0.8.0",
               "FilesAttached": [
@@ -542,16 +552,6 @@
             {
               "Id": "0.6.1",
               "Title": "Waystones 0.6.1",
-              "FilesAttached": [
-                "Waystones.zip"
-              ],
-              "Description": "",
-              "Date": "2026-07-01T16:22:11Z",
-              "Prerelease": false
-            },
-            {
-              "Id": "0.6.0",
-              "Title": "Waystones 0.6.0",
               "FilesAttached": [
                 "Waystones.zip"
               ],
@@ -1250,6 +1250,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-31T12:57:44.8047524Z",
+  "Updated": "2026-12-31T13:50:33.1460836Z",
   "ModelVersion": "1"
 }
