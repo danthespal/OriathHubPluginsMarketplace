@@ -994,10 +994,10 @@
           "Location": "Halimzaki",
           "Name": "WarSpoils",
           "LatestCommit": {
-            "Message": "Initial commit\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "49df3af2d61bcf00b19987d0ae76f3f4246201f7",
+            "Message": "1.0.2: support OriathHub 2.5.0 (SDK 1.0.0)\n\nMove the settings page to the SDK 1.0.0 plugin API. Pricing and tier logic are unchanged.\n\nCo-Authored-By: Claude Opus 5.6 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "7f8385b01698a49eb4a9242c4b3b74f2cf54874a",
             "Author": "Halimzaki",
-            "Date": "2026-12-18T15:38:23Z"
+            "Date": "2026-12-31T07:44:22Z"
           },
           "Releases": [
             {
@@ -1128,10 +1128,10 @@
           "Location": "Halimzaki",
           "Name": "WellOfSoulsTiers",
           "LatestCommit": {
-            "Message": "1.0.2: tell apart tiers that share a roll\n\nCo-Authored-By: Claude Opus 5.6 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "1bf9e055527107cc1bc3182198ddea14e9afbfb3",
+            "Message": "1.0.3: support OriathHub 2.5.0 (SDK 1.0.0)\n\nMove the settings page to the SDK 1.0.0 plugin API. Pricing and tier logic are unchanged.\n\nCo-Authored-By: Claude Opus 5.6 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "d32416b71483e26ffbfe60ad02eb5baaf73e4b00",
             "Author": "Halimzaki",
-            "Date": "2026-12-24T07:48:47Z"
+            "Date": "2026-12-31T07:44:18Z"
           },
           "Releases": [
             {
@@ -1230,6 +1230,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-31T01:52:52.4607697Z",
+  "Updated": "2026-12-31T07:44:44.8811409Z",
   "ModelVersion": "1"
 }
