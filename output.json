@@ -575,10 +575,10 @@
           "Location": "tntuyen",
           "Name": "AutoPot",
           "LatestCommit": {
-            "Message": "feat: AutoPot 2.0.1 \u2013 SDK 1.0 polish\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "e18704646579c2d1a4bb5b2cff4fbfdf04a1cc4c",
+            "Message": "feat: AutoPot 2.0.2 \u2013 aligned Dashboard vitals bars\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "ad4b3dafad06b52d4a095b5a65f6ce66ebb9e50d",
             "Author": "tntuyen",
-            "Date": "2026-12-30T20:24:35Z"
+            "Date": "2026-12-30T21:18:57Z"
           },
           "Releases": [],
           "Private": false
@@ -748,12 +748,22 @@
           "Location": "derekShaheen",
           "Name": "AuraTracker",
           "LatestCommit": {
-            "Message": "Bump plugin version to 1.3.8.10",
-            "Hash": "ef44703e92c2113621841f708913d3def420337e",
+            "Message": "Migrate AuraTracker settings and lifecycle to OriathHub SDK 1.0.0 for v1.3.8.12",
+            "Hash": "5bba6d4f6418cc2bf43f2c5b186c287d86ac9d0d",
             "Author": "derekShaheen",
-            "Date": "2026-09-20T15:43:02Z"
+            "Date": "2026-12-30T21:19:33Z"
           },
           "Releases": [
+            {
+              "Id": "v1.3.8.12",
+              "Title": "AuraTracker-v1.3.8.12",
+              "FilesAttached": [
+                "AuraTracker.zip"
+              ],
+              "Description": "**Full Changelog**: https://github.com/derekShaheen/AuraTracker/compare/v1.3.8.11...v1.3.8.12",
+              "Date": "2026-12-30T21:19:33Z",
+              "Prerelease": false
+            },
             {
               "Id": "v1.3.8.10",
               "Title": "AuraTracker-v1.3.8.10",
@@ -842,16 +852,6 @@
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/compare/v1.3.6...v1.3.7",
               "Date": "2025-09-24T21:38:58Z",
-              "Prerelease": false
-            },
-            {
-              "Id": "v1.3.6",
-              "Title": "AuraTracker-v1.3.6",
-              "FilesAttached": [
-                "AuraTracker-v1.3.6.zip"
-              ],
-              "Description": "**Full Changelog**: https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/compare/v1.3.5...v1.3.6",
-              "Date": "2025-09-20T23:12:37Z",
               "Prerelease": false
             }
           ],
@@ -1230,6 +1230,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-30T20:24:34.1847911Z",
+  "Updated": "2026-12-31T01:52:52.4607697Z",
   "ModelVersion": "1"
 }
