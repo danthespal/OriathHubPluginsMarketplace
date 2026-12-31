@@ -575,10 +575,10 @@
           "Location": "tntuyen",
           "Name": "AutoPot",
           "LatestCommit": {
-            "Message": "feat: AutoPot 2.0.2 \u2013 aligned Dashboard vitals bars\n\nCo-Authored-By: Claude Opus 5.5 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "ad4b3dafad06b52d4a095b5a65f6ce66ebb9e50d",
+            "Message": "perf: AutoPot 2.0.3 \u2013 lighter per-frame work, hideout option",
+            "Hash": "a387ba4ea3d99933ce45b1229159cbf91ee55c63",
             "Author": "tntuyen",
-            "Date": "2026-12-30T21:18:57Z"
+            "Date": "2026-12-31T16:50:45Z"
           },
           "Releases": [],
           "Private": false
@@ -1148,12 +1148,22 @@
           "Location": "Halimzaki",
           "Name": "WellOfSoulsTiers",
           "LatestCommit": {
-            "Message": "1.0.3: support OriathHub 2.5.0 (SDK 1.0.0)\n\nMove the settings page to the SDK 1.0.0 plugin API. Pricing and tier logic are unchanged.\n\nCo-Authored-By: Claude Opus 5.6 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "d32416b71483e26ffbfe60ad02eb5baaf73e4b00",
+            "Message": "1.0.4: tier data for patch 1.0.1.2.3\n\nCo-Authored-By: Claude Opus 5.6 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "49a75d2f19e9ec2d835fd44c9dfc0997c1b53af8",
             "Author": "Halimzaki",
-            "Date": "2026-12-31T07:44:18Z"
+            "Date": "2026-12-31T17:37:52Z"
           },
           "Releases": [
+            {
+              "Id": "v1.0.4",
+              "Title": "Well of Souls Tiers 1.0.4",
+              "FilesAttached": [
+                "WellOfSoulsTiers-1.0.4.zip"
+              ],
+              "Description": "Built against OriathHub SDK 1.0.0.\n\nChanges:\n- Supports OriathHub 2.5.0 (SDK 1.0.0).\n- Every badge now shows PRE or SUF under the tier, for prefix or suffix. Can be turned off in the settings.\n- Tier data updated to game patch 1.0.1.2.3.\n\nInstall: extract the zip into your OriathHub Plugins folder (gives Plugins\\WellOfSoulsTiers\\WellOfSoulsTiers.dll).\n\nSHA-256 (WellOfSoulsTiers-1.0.4.zip): 8289804ABB0764E9B373D6103CCCA74C9D1BA7A183FCD07286F6B7CBE31BB1BE\nSHA-256 (WellOfSoulsTiers.dll): 1A1B896E1FA5B1229980CDF931BA2E8C2B68BC9790F18B3D5124A8778F943124\n",
+              "Date": "2026-12-31T17:37:52Z",
+              "Prerelease": false
+            },
             {
               "Id": "v1.0.2",
               "Title": "Well of Souls Tiers 1.0.2",
@@ -1250,6 +1260,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2026-12-31T13:51:24.5344298Z",
+  "Updated": "2026-12-31T17:39:16.847226Z",
   "ModelVersion": "1"
 }
