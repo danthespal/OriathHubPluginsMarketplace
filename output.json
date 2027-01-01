@@ -603,6 +603,16 @@
           },
           "Releases": [
             {
+              "Id": "v1.6.2",
+              "Title": "RunePricer v1.6.2",
+              "FilesAttached": [
+                "RunePricer.zip"
+              ],
+              "Description": "",
+              "Date": "2026-09-10T12:31:28Z",
+              "Prerelease": false
+            },
+            {
               "Id": "v1.6.1",
               "Title": "RunePricer v1.6.1",
               "FilesAttached": [
@@ -689,16 +699,6 @@
                 "RunePricer.zip"
               ],
               "Description": "### Changed\r\n- The Runeshape panel search now uses the host\u0027s fast UI readers instead of its own memory offsets. That makes it faster (one read per panel instead of one per child) and less likely to break after game patches.\r\n- Rebuilt against SDK 0.18.0 (from 0.12.0).",
-              "Date": "2026-09-10T12:31:28Z",
-              "Prerelease": false
-            },
-            {
-              "Id": "v1.2.6",
-              "Title": "RunePricer v1.2.6",
-              "FilesAttached": [
-                "RunePricer.zip"
-              ],
-              "Description": "## Fixes\r\n- Fixed a rare freeze/crash while the overlay was building its internal UI cache.\r\n- RunePricer: Rune-encounter prices now show correctly on the World overlay and the Large/Mini Map \u2014 previously they only - appeared on the reward selection panel.\r\n- RunePricer: Fixed the plugin losing track of the reward panel and rune encounters after the latest game update.\r\n- RunePricer: Removed an inaccurate estimated price that could appear for some uncut gem rewards.\r\n\r\n## Improved\r\n- RunePricer: Reduced overhead when tracking multiple rune encounters, for smoother performance in busy Expedition areas.\r\n- RunePricer: Fixed a potential crash when the game window is minimized.",
               "Date": "2026-09-10T12:31:28Z",
               "Prerelease": false
             }
@@ -1260,6 +1260,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2027-01-01T09:40:32.8884433Z",
+  "Updated": "2027-01-01T10:10:09.6421087Z",
   "ModelVersion": "1"
 }
