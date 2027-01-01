@@ -30,10 +30,10 @@
           "Location": "danthespal",
           "Name": "Radar",
           "LatestCommit": {
-            "Message": "1.5.0",
-            "Hash": "b5d93ca6d4526f060ffb0cdfae4f6c6741dcd509",
+            "Message": "1.5.1",
+            "Hash": "421f370cd6d3a075d3c1cac0be3b321f7199bfad",
             "Author": "danthespal",
-            "Date": "2026-12-30T10:51:59Z"
+            "Date": "2027-01-01T10:19:26Z"
           },
           "Releases": [],
           "Private": true
@@ -114,10 +114,10 @@
           "Location": "danthespal",
           "Name": "Pathfinding",
           "LatestCommit": {
-            "Message": "1.2.0",
-            "Hash": "c2d737d37646909e27da61f4fab390b3d8e8112c",
+            "Message": "1.2.1",
+            "Hash": "a17d887b45eb85817f6c5ce95312f6de179231ca",
             "Author": "danthespal",
-            "Date": "2026-12-30T11:50:54Z"
+            "Date": "2027-01-01T10:19:52Z"
           },
           "Releases": [],
           "Private": true
@@ -148,7 +148,7 @@
                 "Expedition.zip"
               ],
               "Description": "",
-              "Date": "2026-09-18T10:52:56Z",
+              "Date": "2027-01-01T10:12:07Z",
               "Prerelease": false
             },
             {
@@ -158,7 +158,7 @@
                 "Expedition.zip"
               ],
               "Description": "",
-              "Date": "2026-09-18T10:52:56Z",
+              "Date": "2026-12-30T11:25:42Z",
               "Prerelease": false
             },
             {
@@ -168,7 +168,7 @@
                 "Expedition.zip"
               ],
               "Description": "",
-              "Date": "2026-09-18T10:52:56Z",
+              "Date": "2026-12-28T18:37:26Z",
               "Prerelease": false
             },
             {
@@ -178,7 +178,7 @@
                 "Expedition.zip"
               ],
               "Description": "",
-              "Date": "2026-09-18T10:52:56Z",
+              "Date": "2026-12-27T00:33:50Z",
               "Prerelease": false
             },
             {
@@ -188,7 +188,7 @@
                 "Expedition.zip"
               ],
               "Description": "",
-              "Date": "2026-09-18T10:52:56Z",
+              "Date": "2026-12-22T21:36:04Z",
               "Prerelease": false
             },
             {
@@ -198,7 +198,7 @@
                 "Expedition.zip"
               ],
               "Description": "",
-              "Date": "2026-09-18T10:52:56Z",
+              "Date": "2026-12-22T14:33:35Z",
               "Prerelease": false
             },
             {
@@ -208,7 +208,7 @@
                 "Expedition.zip"
               ],
               "Description": "",
-              "Date": "2026-09-18T10:52:56Z",
+              "Date": "2026-12-22T12:26:36Z",
               "Prerelease": false
             },
             {
@@ -218,7 +218,7 @@
                 "Expedition.zip"
               ],
               "Description": "",
-              "Date": "2026-09-18T10:52:56Z",
+              "Date": "2026-12-19T00:11:28Z",
               "Prerelease": false
             },
             {
@@ -228,7 +228,7 @@
                 "Expedition.zip"
               ],
               "Description": "",
-              "Date": "2026-09-18T10:52:56Z",
+              "Date": "2026-09-20T15:05:51Z",
               "Prerelease": false
             },
             {
@@ -238,7 +238,7 @@
                 "Expedition.zip"
               ],
               "Description": "## Added\r\n- Added a live Expedition control window with plan/clear actions, route strategy selection, detonator state, blast radius, fuse length, explosive count, and remnant count.\r\n- Added configurable plan and clear-route hotkeys.\r\n- Added route planning with terrain clearance, fuse-length constraints, route refinement, target anchoring, placed-explosive progress, and off-route detection.\r\n- Added named strategy files under config/strategies/, including Balanced, Remnants, Juiced, Fast, and Logbooks presets.\r\n- Added configurable route priorities and exalted-orb base weights for:- Runic Remnant rewards.\r\n-- Remnant monster waves.\r\n-- Chests and caverns.\r\n-- Runic monster markers.\r\n-- Marker categories and minimap icons.\r\n-- Propagating rune effects.\r\n- Added Runic Remnant price evaluation using compatible/selected rune-forge recipes.\r\n- Added price labels in the world, Large Map, minimap, and Runeshape reward panel.\r\n- Added Expedition research notes and the new user documentation.\r\n## Changed\r\n- Replaced the former map helper with the new route-planning flow.\r\n- Uses the live game-provided blast radius and fuse data instead of manual estimates.\r\n- Uses terrain-aware grid positions and entity-specific blast-radius bonuses.\r\n- Prevents caverns and remnants from being unearthed by the same explosion.\r\n- Clears route and price state when disabled or when the area changes.\r\n## Fixes\r\n- Fixed stale route/price state surviving disable and re-enable.\r\n- Fixed Large Map Runic Remnant price labels being hidden behind Radar\u2019s Expedition2Encounter icon by rendering those labels on the foreground layer.\r\n- Added bounds to controller/listener reads to avoid oversized corrupted game containers causing excessive allocations.",
-              "Date": "2026-09-18T10:14:41Z",
+              "Date": "2026-09-18T10:42:47Z",
               "Prerelease": false
             }
           ],
@@ -270,7 +270,7 @@
                 "Notify.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T17:26:58Z",
+              "Date": "2026-12-30T15:32:22Z",
               "Prerelease": false
             },
             {
@@ -280,7 +280,7 @@
                 "Notify.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T17:26:58Z",
+              "Date": "2026-09-10T08:07:46Z",
               "Prerelease": false
             },
             {
@@ -290,7 +290,7 @@
                 "Notify.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T17:26:58Z",
+              "Date": "2026-07-13T17:28:42Z",
               "Prerelease": false
             }
           ],
@@ -322,7 +322,7 @@
                 "ExpMeter.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T08:20:02Z",
+              "Date": "2026-12-30T11:41:58Z",
               "Prerelease": false
             },
             {
@@ -332,7 +332,7 @@
                 "ExpMeter.zip"
               ],
               "Description": "\r\n",
-              "Date": "2026-07-13T08:20:02Z",
+              "Date": "2026-12-27T17:57:11Z",
               "Prerelease": false
             },
             {
@@ -342,7 +342,7 @@
                 "ExpMeter.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T08:20:02Z",
+              "Date": "2026-12-26T08:23:59Z",
               "Prerelease": false
             },
             {
@@ -352,7 +352,7 @@
                 "ExpMeter.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T08:20:02Z",
+              "Date": "2026-07-13T16:37:54Z",
               "Prerelease": false
             },
             {
@@ -362,7 +362,7 @@
                 "ExpMeter.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T08:20:02Z",
+              "Date": "2026-07-13T08:20:42Z",
               "Prerelease": false
             }
           ],
@@ -394,7 +394,7 @@
                 "Ritual.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T07:51:48Z",
+              "Date": "2026-12-30T11:12:33Z",
               "Prerelease": false
             },
             {
@@ -404,7 +404,7 @@
                 "Ritual.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T07:51:48Z",
+              "Date": "2026-12-29T16:47:17Z",
               "Prerelease": false
             },
             {
@@ -414,7 +414,7 @@
                 "Ritual.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T07:51:48Z",
+              "Date": "2026-12-27T17:58:20Z",
               "Prerelease": false
             },
             {
@@ -424,7 +424,7 @@
                 "Ritual.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T07:51:48Z",
+              "Date": "2026-12-15T16:48:15Z",
               "Prerelease": false
             },
             {
@@ -434,7 +434,7 @@
                 "Ritual.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T07:51:48Z",
+              "Date": "2026-12-15T13:38:42Z",
               "Prerelease": false
             },
             {
@@ -444,7 +444,7 @@
                 "Ritual.zip"
               ],
               "Description": "",
-              "Date": "2026-07-13T07:51:48Z",
+              "Date": "2026-09-21T15:23:14Z",
               "Prerelease": false
             }
           ],
@@ -476,7 +476,7 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z",
+              "Date": "2027-01-01T09:39:05Z",
               "Prerelease": false
             },
             {
@@ -486,7 +486,7 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z",
+              "Date": "2026-12-31T13:50:05Z",
               "Prerelease": false
             },
             {
@@ -496,7 +496,7 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z",
+              "Date": "2026-12-30T14:46:30Z",
               "Prerelease": false
             },
             {
@@ -506,7 +506,7 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z",
+              "Date": "2026-12-29T18:11:31Z",
               "Prerelease": false
             },
             {
@@ -516,7 +516,7 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z",
+              "Date": "2026-12-29T07:21:53Z",
               "Prerelease": false
             },
             {
@@ -526,7 +526,7 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z",
+              "Date": "2026-12-26T08:48:38Z",
               "Prerelease": false
             },
             {
@@ -536,7 +536,7 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z",
+              "Date": "2026-12-17T16:32:15Z",
               "Prerelease": false
             },
             {
@@ -546,7 +546,7 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z",
+              "Date": "2026-09-15T15:20:15Z",
               "Prerelease": false
             },
             {
@@ -556,7 +556,7 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z",
+              "Date": "2026-07-13T17:42:36Z",
               "Prerelease": false
             },
             {
@@ -566,7 +566,7 @@
                 "Waystones.zip"
               ],
               "Description": "",
-              "Date": "2026-07-01T16:22:11Z",
+              "Date": "2026-07-06T07:04:14Z",
               "Prerelease": false
             }
           ],
@@ -619,7 +619,7 @@
                 "RunePricer.zip"
               ],
               "Description": "",
-              "Date": "2026-09-10T12:31:28Z",
+              "Date": "2027-01-01T10:09:52Z",
               "Prerelease": false
             },
             {
@@ -629,7 +629,7 @@
                 "RunePricer.zip"
               ],
               "Description": "",
-              "Date": "2026-09-10T12:31:28Z",
+              "Date": "2026-12-30T12:37:41Z",
               "Prerelease": false
             },
             {
@@ -639,7 +639,7 @@
                 "RunePricer.zip"
               ],
               "Description": "",
-              "Date": "2026-09-10T12:31:28Z",
+              "Date": "2026-12-30T11:35:36Z",
               "Prerelease": false
             },
             {
@@ -649,7 +649,7 @@
                 "RunePricer.zip"
               ],
               "Description": "",
-              "Date": "2026-09-10T12:31:28Z",
+              "Date": "2026-12-27T00:33:48Z",
               "Prerelease": false
             },
             {
@@ -659,7 +659,7 @@
                 "RunePricer.zip"
               ],
               "Description": "",
-              "Date": "2026-09-10T12:31:28Z",
+              "Date": "2026-12-25T18:54:46Z",
               "Prerelease": false
             },
             {
@@ -669,7 +669,7 @@
                 "RunePricer.zip"
               ],
               "Description": "",
-              "Date": "2026-09-10T12:31:28Z",
+              "Date": "2026-12-22T20:10:08Z",
               "Prerelease": false
             },
             {
@@ -679,7 +679,7 @@
                 "RunePricer.zip"
               ],
               "Description": "",
-              "Date": "2026-09-10T12:31:28Z",
+              "Date": "2026-12-15T17:19:12Z",
               "Prerelease": false
             },
             {
@@ -689,7 +689,7 @@
                 "RunePricer.zip"
               ],
               "Description": "",
-              "Date": "2026-09-10T12:31:28Z",
+              "Date": "2026-12-13T08:52:18Z",
               "Prerelease": false
             },
             {
@@ -699,7 +699,7 @@
                 "RunePricer.zip"
               ],
               "Description": "- bug fix",
-              "Date": "2026-09-10T12:31:28Z",
+              "Date": "2026-09-15T14:17:22Z",
               "Prerelease": false
             },
             {
@@ -709,7 +709,7 @@
                 "RunePricer.zip"
               ],
               "Description": "### Changed\r\n- The Runeshape panel search now uses the host\u0027s fast UI readers instead of its own memory offsets. That makes it faster (one read per panel instead of one per child) and less likely to break after game patches.\r\n- Rebuilt against SDK 0.18.0 (from 0.12.0).",
-              "Date": "2026-09-10T12:31:28Z",
+              "Date": "2026-09-15T08:20:34Z",
               "Prerelease": false
             }
           ],
@@ -739,7 +739,7 @@
               "Title": "BetterLootTracker v1.9.1",
               "FilesAttached": [],
               "Description": "Updated SDK to 0.7.2",
-              "Date": "2026-06-25T14:24:32Z",
+              "Date": "2026-06-25T14:26:00Z",
               "Prerelease": false
             }
           ],
@@ -771,7 +771,7 @@
                 "AuraTracker.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/AuraTracker/compare/v1.3.8.11...v1.3.8.12",
-              "Date": "2026-12-30T21:19:33Z",
+              "Date": "2026-12-30T23:42:00Z",
               "Prerelease": false
             },
             {
@@ -781,7 +781,7 @@
                 "AuraTracker.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/AuraTracker/compare/v1.3.8.9...v1.3.8.10",
-              "Date": "2026-09-20T15:43:02Z",
+              "Date": "2026-09-20T15:44:24Z",
               "Prerelease": false
             },
             {
@@ -791,7 +791,7 @@
                 "AuraTracker.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/AuraTracker/compare/v1.3.8.8...v1.3.8.9",
-              "Date": "2026-09-05T01:46:03Z",
+              "Date": "2026-09-05T01:47:24Z",
               "Prerelease": false
             },
             {
@@ -801,7 +801,7 @@
                 "AuraTracker.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/AuraTracker/compare/1.3.8.7...v1.3.8.8",
-              "Date": "2026-08-22T15:47:08Z",
+              "Date": "2026-08-22T15:48:04Z",
               "Prerelease": false
             },
             {
@@ -811,7 +811,7 @@
                 "AuraTracker-v1.3.8.5.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/AuraTracker/compare/v1.3.8.4...v1.3.8.5",
-              "Date": "2026-06-23T22:05:35Z",
+              "Date": "2026-06-23T22:07:38Z",
               "Prerelease": false
             },
             {
@@ -821,7 +821,7 @@
                 "AuraTracker-v1.3.8.4.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/AuraTracker/compare/v1.3.8.3...v1.3.8.4",
-              "Date": "2026-06-23T21:27:53Z",
+              "Date": "2026-06-23T21:29:21Z",
               "Prerelease": false
             },
             {
@@ -831,7 +831,7 @@
                 "AuraTracker-v1.3.8.2.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/compare/v1.3.8.1...v1.3.8.2",
-              "Date": "2025-10-02T05:31:58Z",
+              "Date": "2025-10-02T05:33:07Z",
               "Prerelease": false
             },
             {
@@ -841,7 +841,7 @@
                 "AuraTracker-v1.3.8.1.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/compare/v1.3.8...v1.3.8.1",
-              "Date": "2025-09-30T18:25:48Z",
+              "Date": "2025-09-30T18:27:02Z",
               "Prerelease": false
             },
             {
@@ -851,7 +851,7 @@
                 "AuraTracker-v1.3.8.zip"
               ],
               "Description": "## What\u0027s Changed\n* Refactor AuraTracker into modular components by @derekShaheen in https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/pull/1\n* Structure Refactor by @derekShaheen in https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/pull/2\n* Detect open menus via LargeMap center by @derekShaheen in https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/pull/3\n\n## New Contributors\n* @derekShaheen made their first contribution in https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/pull/1\n\n**Full Changelog**: https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/compare/v1.3.7...v1.3.8",
-              "Date": "2025-09-26T00:59:28Z",
+              "Date": "2025-09-26T01:00:39Z",
               "Prerelease": false
             },
             {
@@ -861,7 +861,7 @@
                 "AuraTracker-v1.3.7.zip"
               ],
               "Description": "**Full Changelog**: https://github.com/derekShaheen/Aura-Tracker-Gamehelper2/compare/v1.3.6...v1.3.7",
-              "Date": "2025-09-24T21:38:58Z",
+              "Date": "2025-09-24T21:40:32Z",
               "Prerelease": false
             }
           ],
@@ -880,10 +880,10 @@
           "Location": "danthespal",
           "Name": "Sanctum",
           "LatestCommit": {
-            "Message": "1.3.0",
-            "Hash": "41d463f04920e39164732a08030140e301c2d1a9",
+            "Message": "1.3.1",
+            "Hash": "fb5689520724ebfb0050a5c6bd39cc9e453bd4fc",
             "Author": "danthespal",
-            "Date": "2026-12-30T11:46:26Z"
+            "Date": "2027-01-01T10:19:39Z"
           },
           "Releases": [],
           "Private": true
@@ -935,7 +935,7 @@
                 "KillCounter.zip"
               ],
               "Description": "",
-              "Date": "2026-12-17T09:06:22Z",
+              "Date": "2026-12-30T12:25:12Z",
               "Prerelease": false
             },
             {
@@ -945,7 +945,7 @@
                 "KillCounter.zip"
               ],
               "Description": "",
-              "Date": "2026-12-17T09:06:22Z",
+              "Date": "2026-12-25T20:15:08Z",
               "Prerelease": false
             },
             {
@@ -955,7 +955,7 @@
                 "KillCounter.zip"
               ],
               "Description": "",
-              "Date": "2026-12-17T09:06:22Z",
+              "Date": "2026-12-19T09:42:13Z",
               "Prerelease": false
             },
             {
@@ -965,7 +965,7 @@
                 "KillCounter.zip"
               ],
               "Description": "",
-              "Date": "2026-12-17T09:06:22Z",
+              "Date": "2026-12-18T14:33:30Z",
               "Prerelease": false
             },
             {
@@ -975,7 +975,7 @@
                 "KillCounter.zip"
               ],
               "Description": "",
-              "Date": "2026-12-17T09:06:22Z",
+              "Date": "2026-12-17T09:30:25Z",
               "Prerelease": false
             },
             {
@@ -985,7 +985,7 @@
                 "KillCounter.zip"
               ],
               "Description": "",
-              "Date": "2026-12-17T09:06:22Z",
+              "Date": "2026-12-17T09:08:04Z",
               "Prerelease": false
             }
           ],
@@ -1017,7 +1017,7 @@
                 "WarSpoils-1.0.1.zip"
               ],
               "Description": "Built against OriathHub SDK 0.29.0.\n\nInstall: extract the zip into your OriathHub Plugins folder (gives Plugins\\WarSpoils\\WarSpoils.dll).\n\nSHA-256 (WarSpoils-1.0.1.zip): C701297E351C8007A6FE931939C7FAB124777DD741A395B9F1380D2F9A157194\nSHA-256 (WarSpoils.dll): F1DD676F2AC608E04BFE2336F10614EF6480290FC687A1A3DDA01626ED69507E",
-              "Date": "2026-12-18T15:38:23Z",
+              "Date": "2026-12-18T14:23:39Z",
               "Prerelease": false
             }
           ],
@@ -1049,7 +1049,7 @@
                 "Stashie.zip"
               ],
               "Description": "",
-              "Date": "2026-12-20T13:48:46Z",
+              "Date": "2026-12-31T12:56:07Z",
               "Prerelease": false
             },
             {
@@ -1059,7 +1059,7 @@
                 "Stashie.zip"
               ],
               "Description": "",
-              "Date": "2026-12-20T13:48:46Z",
+              "Date": "2026-12-31T11:22:48Z",
               "Prerelease": false
             },
             {
@@ -1069,7 +1069,7 @@
                 "Stashie.zip"
               ],
               "Description": "",
-              "Date": "2026-12-20T13:48:46Z",
+              "Date": "2026-12-30T14:01:31Z",
               "Prerelease": false
             },
             {
@@ -1079,7 +1079,7 @@
                 "Stashie.zip"
               ],
               "Description": "",
-              "Date": "2026-12-20T13:48:46Z",
+              "Date": "2026-12-29T17:59:45Z",
               "Prerelease": false
             },
             {
@@ -1089,7 +1089,7 @@
                 "Stashie.zip"
               ],
               "Description": "",
-              "Date": "2026-12-20T13:48:46Z",
+              "Date": "2026-12-24T08:49:42Z",
               "Prerelease": false
             },
             {
@@ -1099,7 +1099,7 @@
                 "Stashie.zip"
               ],
               "Description": "",
-              "Date": "2026-12-20T13:48:46Z",
+              "Date": "2026-12-23T08:04:35Z",
               "Prerelease": false
             },
             {
@@ -1109,7 +1109,7 @@
                 "Stashie.zip"
               ],
               "Description": "",
-              "Date": "2026-12-20T13:48:46Z",
+              "Date": "2026-12-22T19:33:52Z",
               "Prerelease": false
             },
             {
@@ -1119,7 +1119,7 @@
                 "Stashie.zip"
               ],
               "Description": "",
-              "Date": "2026-12-20T13:48:46Z",
+              "Date": "2026-12-22T19:11:45Z",
               "Prerelease": false
             },
             {
@@ -1129,7 +1129,7 @@
                 "Stashie.zip"
               ],
               "Description": "",
-              "Date": "2026-12-20T13:48:46Z",
+              "Date": "2026-12-22T12:20:06Z",
               "Prerelease": false
             },
             {
@@ -1139,7 +1139,7 @@
                 "Stashie.zip"
               ],
               "Description": "",
-              "Date": "2026-12-20T13:48:46Z",
+              "Date": "2026-12-20T13:51:48Z",
               "Prerelease": false
             }
           ],
@@ -1171,7 +1171,7 @@
                 "WellOfSoulsTiers-1.0.4.zip"
               ],
               "Description": "Built against OriathHub SDK 1.0.0.\n\nChanges:\n- Supports OriathHub 2.5.0 (SDK 1.0.0).\n- Every badge now shows PRE or SUF under the tier, for prefix or suffix. Can be turned off in the settings.\n- Tier data updated to game patch 1.0.1.2.3.\n\nInstall: extract the zip into your OriathHub Plugins folder (gives Plugins\\WellOfSoulsTiers\\WellOfSoulsTiers.dll).\n\nSHA-256 (WellOfSoulsTiers-1.0.4.zip): 8289804ABB0764E9B373D6103CCCA74C9D1BA7A183FCD07286F6B7CBE31BB1BE\nSHA-256 (WellOfSoulsTiers.dll): 1A1B896E1FA5B1229980CDF931BA2E8C2B68BC9790F18B3D5124A8778F943124\n",
-              "Date": "2026-12-31T17:37:52Z",
+              "Date": "2026-12-31T17:38:41Z",
               "Prerelease": false
             },
             {
@@ -1181,7 +1181,7 @@
                 "WellOfSoulsTiers-1.0.2.zip"
               ],
               "Description": "Built against OriathHub SDK 0.32.0.\n\nChanges:\n- Modifiers whose roll fits two tiers (such as added physical damage) now show the exact tier, or a range like T4-5, instead of \u0022?\u0022.\n- A stray mod id from a neighbouring row no longer overrides clear text.\n\nInstall: extract the zip into your OriathHub Plugins folder (gives Plugins\\WellOfSoulsTiers\\WellOfSoulsTiers.dll).\n\nSHA-256 (WellOfSoulsTiers-1.0.2.zip): B83F304792845BFFE4E6F38DC7206CB87D51E5E274832871CA6336245D44D553\nSHA-256 (WellOfSoulsTiers.dll): 9BBD0297514913640FED0733FEE50DBADA4DCDFDCCD6EA30DB39DF1A975928C1\n",
-              "Date": "2026-12-24T07:48:47Z",
+              "Date": "2026-12-24T07:49:02Z",
               "Prerelease": false
             },
             {
@@ -1191,7 +1191,7 @@
                 "WellOfSoulsTiers-1.0.1.zip"
               ],
               "Description": "Built against OriathHub SDK 0.32.0.\n\nInstall: extract the zip into your OriathHub Plugins folder (gives Plugins\\WellOfSoulsTiers\\WellOfSoulsTiers.dll).\n\nSHA-256 (WellOfSoulsTiers-1.0.1.zip): 6D0644B48E39DCCC61DD244F51C96A6793558B2E8900FE4BC4469F77EB44684A\nSHA-256 (WellOfSoulsTiers.dll): 5B28937E2DF184D33842588E15A17EDAD641FF267519965B2E71BF1E5AF4BF50\n",
-              "Date": "2026-12-22T09:47:20Z",
+              "Date": "2026-12-22T09:48:00Z",
               "Prerelease": false
             }
           ],
@@ -1221,7 +1221,7 @@
               "Title": "Monsters Modifiers Alerts 2.1.0",
               "FilesAttached": [],
               "Description": "Amanamu Void Alert is now Monsters Modifiers Alerts. It covers every game mechanic, not only the Abyss.\n\n**Needs OriathHub 2.5.0 or newer.** Restart OriathHub first, so that it updates itself.\n\n## New\n\n- **222 modifiers** of rare monsters, Abyss, Expedition runes, Essences, Delirium, Azmeri spirits, corrupted monsters and Sanguar.\n- **Rogue Exiles, bosses and other unique monsters** can be marked too.\n- **A description** under almost every modifier.\n- **A colour and a voice for each mechanic.** Any single modifier can have its own colour and text.\n- **Dashboard** with the monsters marked now, and the modifiers that monsters around you had. When a game patch adds a modifier, turn it on there.\n- All settings are in the new OriathHub window.\n\n## Changed\n\n- The plugin has a new name. In the Marketplace and in the Plugins folder it is still AmanamuVoidAlert.\n- A monster is marked as Amanamu\u0027s only when it has the modifier. Others that walk through its cloud no longer give a false alert.\n\n## Good to know\n\n- Your settings are kept. After the update only the Abyss modifiers you had are on. Turn on others under Settings, Modifiers.\n- Not every modifier has been seen in the game yet, Delirium and Sanguar in particular.\n\nOriginal plugin by 1k4ru5g3. OriathHub port and the other mechanics by Mescu.\n",
-              "Date": "2026-12-30T17:10:45Z",
+              "Date": "2026-12-30T17:15:26Z",
               "Prerelease": false
             },
             {
@@ -1229,7 +1229,7 @@
               "Title": "Amanamu Void Alert 1.5.0",
               "FilesAttached": [],
               "Description": "The plugin now covers every abyss modifier, not just Amanamu\u0027s Void, and can speak when it finds a monster.\n\n## New\n\n- **All 17 abyss modifiers.** Choose which monsters get marked: Amanamu\u0027s Void, Kurgal\u0027s Last Gasp, Ulaman\u0027s Legion and the 14 Abyssal modifiers. Only Amanamu\u0027s Void is ticked at first.\n- **Voice alert.** Windows text to speech says a text of your choice when a monster is found, with a separate text and Test button for Amanamu, Kurgal and Ulaman. You can also have the Abyssal modifiers spoken by name. Volume, speed and the pause between alerts are adjustable.\n- **Settings in tabs.** Monsters, Voice, Markers, Look, Visibility and Detection.\n- **Markers hide while a game menu is open**, such as a side panel, the skill tree or the atlas.\n\n## Changed\n\n- The arrow at the screen edge now also shows while the monster is on screen. For the old behaviour, tick \u0022Only while the monster is off screen\u0022.\n- Labels use the names from the game. A monster with several ticked modifiers lists all of them.\n- Kurgal, Ulaman and the Abyssal modifiers have their own colours.\n- When more than 24 monsters could be marked, those with a Lichborn modifier come first, then the nearest.\n\n## Fixed\n\n- A rare monster that gains a modifier later is now found.\n- Another monster that walks through a void cloud no longer keeps an Amanamu marker.\n- When the cloud state can\u0027t be read yet, the marker is grey instead of green.\n- Markers no longer expire while the game is paused with the Esc menu.\n\n## Good to know\n\n- Your settings are kept.\n- The voice alert is on after the update. To turn it off, untick \u0022Speak when a monster is found\u0022.\n- Markers can\u0027t hide behind menus in controller mode, because OriathHub can\u0027t detect open menus there yet.\n- Needs OriathHub with SDK 0.44.0 or newer.\n\nOriginal plugin by 1k4ru5g3. OriathHub port by Mescu.\n\n",
-              "Date": "2026-12-28T15:18:01Z",
+              "Date": "2026-12-28T15:16:45Z",
               "Prerelease": false
             }
           ],
@@ -1259,7 +1259,7 @@
               "Title": "Temple Solver v1.7.0",
               "FilesAttached": [],
               "Description": "- Built with OriathHub SDK 1.0.0. It needs OriathHub 2.5.0 or newer: an older one does not load this version, and a newer one does not load the versions before it.\n- The panel over the game is gone, as OriathHub no longer allows plugins to open windows there. Everything it showed is now on the Dashboard of the plugin\u0027s page in the OriathHub window: what to place, the medallions, the bonuses, the rewards of the Architect, and changing the temple by hand. The overlay on the Temple Console stays as it was.\n- F9 has no use any more. F7 still scans, and F8 shows or hides the overlay.\n- The settings are drawn by OriathHub in its own style. Yours are kept.\n- When the OriathHub window covers part of the temple during a scan, the warning says so, and cards behind it are not taken for used.\n- Releases only have the source code now.\r\n",
-              "Date": "2026-12-30T15:09:38Z",
+              "Date": "2026-12-30T15:14:42Z",
               "Prerelease": false
             }
           ],
@@ -1270,6 +1270,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2027-01-01T10:19:03.2194901Z",
+  "Updated": "2027-01-01T10:20:09.8940206Z",
   "ModelVersion": "1"
 }
