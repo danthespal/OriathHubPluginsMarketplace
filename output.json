@@ -1268,8 +1268,40 @@
       ],
       "Description": "It reads the Vaal Temple console from the screen and shows where to place your room cards and medallions.",
       "EndorsedAuthor": "Cavad"
+    },
+    {
+      "Name": "Essence",
+      "OriginalAuthor": "MrOne",
+      "Forks": [
+        {
+          "Author": "MrOneD",
+          "Location": "MrOneD",
+          "Name": "Essence",
+          "LatestCommit": {
+            "Message": "Initial commit",
+            "Hash": "2a50c3856c2b39a605da5755abcbd39c5a29a50d",
+            "Author": "MrOneD",
+            "Date": "2027-01-01T16:46:00Z"
+          },
+          "Releases": [
+            {
+              "Id": "0.1.0",
+              "Title": "Essence 0.1.0",
+              "FilesAttached": [
+                "Essence.zip"
+              ],
+              "Description": "",
+              "Date": "2027-01-01T16:53:41Z",
+              "Prerelease": false
+            }
+          ],
+          "Private": true
+        }
+      ],
+      "Description": "Monolith Essence Pricer, Wishlist Highlights, Vaal Advisor.",
+      "EndorsedAuthor": "MrOne"
     }
   ],
-  "Updated": "2027-01-01T10:20:58.1003713Z",
+  "Updated": "2027-01-01T17:25:09.0837317Z",
   "ModelVersion": "1"
 }
