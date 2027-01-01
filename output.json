@@ -9,10 +9,10 @@
           "Location": "danthespal",
           "Name": "HealthBars",
           "LatestCommit": {
-            "Message": "Update OriathHub.Sdk.1.0.0.nupkg",
-            "Hash": "8e8930d629531bae1982def478ba718ace01a3d8",
+            "Message": "1.4.1",
+            "Hash": "6cab1a1c0b15358dc9e6a4dfdb7a145057b454ef",
             "Author": "danthespal",
-            "Date": "2026-12-30T12:27:23Z"
+            "Date": "2027-01-01T10:18:47Z"
           },
           "Releases": [],
           "Private": true
@@ -51,10 +51,10 @@
           "Location": "danthespal",
           "Name": "NinjaPricer",
           "LatestCommit": {
-            "Message": "1.3.0",
-            "Hash": "717127ea3c902a604d101e4d4d4b24837c189581",
+            "Message": "1.3.1",
+            "Hash": "ff697630e060d3f95917d929fb55f2118eaf4304",
             "Author": "danthespal",
-            "Date": "2026-12-30T10:55:52Z"
+            "Date": "2027-01-01T10:19:00Z"
           },
           "Releases": [],
           "Private": true
@@ -72,10 +72,10 @@
           "Location": "danthespal",
           "Name": "AutoHotKeyTrigger",
           "LatestCommit": {
-            "Message": "2.1.0",
-            "Hash": "a761cebd1e921bc7e457044ba1790003ae115522",
+            "Message": "2.1.1",
+            "Hash": "67a077d9b47ef7ebe7ac5681a992568e5f202c60",
             "Author": "danthespal",
-            "Date": "2026-12-30T11:09:20Z"
+            "Date": "2027-01-01T10:18:19Z"
           },
           "Releases": [],
           "Private": true
@@ -901,10 +901,10 @@
           "Location": "danthespal",
           "Name": "ConquerorsBattleAssistant",
           "LatestCommit": {
-            "Message": "1.1.0",
-            "Hash": "874bdcc067036d16b935120d8ce39cc16318e9b9",
+            "Message": "1.1.1",
+            "Hash": "9adf63c83d553f62802e5dadaee31a7b98e3eec1",
             "Author": "danthespal",
-            "Date": "2026-12-30T11:11:57Z"
+            "Date": "2027-01-01T10:18:32Z"
           },
           "Releases": [],
           "Private": true
@@ -1270,6 +1270,6 @@
       "EndorsedAuthor": "Cavad"
     }
   ],
-  "Updated": "2027-01-01T10:14:01.7032564Z",
+  "Updated": "2027-01-01T10:19:03.2194901Z",
   "ModelVersion": "1"
 }
