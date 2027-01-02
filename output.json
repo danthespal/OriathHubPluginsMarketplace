@@ -1004,10 +1004,10 @@
           "Location": "Halimzaki",
           "Name": "WarSpoils",
           "LatestCommit": {
-            "Message": "1.0.2: support OriathHub 2.5.0 (SDK 1.0.0)\n\nMove the settings page to the SDK 1.0.0 plugin API. Pricing and tier logic are unchanged.\n\nCo-Authored-By: Claude Opus 5.6 \u003Cnoreply@anthropic.com\u003E",
-            "Hash": "7f8385b01698a49eb4a9242c4b3b74f2cf54874a",
+            "Message": "1.1.0: also price the merchant\u0027s window in Moment of Zen and other merchant maps\n\nCo-Authored-By: Claude Opus 5.6 \u003Cnoreply@anthropic.com\u003E",
+            "Hash": "36cc7b86e2af15ad294f35ad498b5ff41cf0a2fc",
             "Author": "Halimzaki",
-            "Date": "2026-12-31T07:44:22Z"
+            "Date": "2027-01-02T18:03:03Z"
           },
           "Releases": [
             {
@@ -1302,6 +1302,6 @@
       "EndorsedAuthor": "MrOne"
     }
   ],
-  "Updated": "2027-01-02T16:30:35.8504524Z",
+  "Updated": "2027-01-02T18:03:04.5663174Z",
   "ModelVersion": "1"
 }
